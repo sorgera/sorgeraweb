@@ -1,0 +1,23 @@
+# Sorgera
+
+> Sorgera Yazılım Teknolojileri Anonim Şirketi provides SAP consulting and integration, and operates the Sorgera Services e-invoicing platform.
+
+## Corporate website
+
+- [English](https://www.sorgera.com/en/index.html)
+- [Türkçe](https://www.sorgera.com/)
+- [SAP eDocument integration](https://www.sorgera.com/en/sap-edocument-aif.html)
+
+## Sorgera Services
+
+- [E-invoicing tools](https://www.sorgera.com/en/e-invoicing-tools.html): Use cases for Peppol, PINT, ZUGFeRD 2.5, XRechnung, Factur-X 1.09, KSeF FA(3) and CII-to-UBL conversion.
+- [Sample invoices](https://www.sorgera.com/en/e-invoice-examples.html): Synthetic XML invoices, PDF outputs and hybrid invoices for testing.
+- [Technology and integration](https://www.sorgera.com/en/e-invoicing-technology.html): XML validation, hybrid invoice formats, ERP integration and agent workflows.
+- [Privacy and data protection](https://www.sorgera.com/en/e-invoicing-data-protection.html): How standard invoice operations, accounts and optional AI analysis handle data.
+- [E-fatura araçları](https://www.sorgera.com/efatura-araclari.html)
+- [Örnek faturalar](https://www.sorgera.com/efatura-ornekleri.html)
+- [API documentation](https://services.sorgera.com/docs)
+- [Agent and MCP integration](https://services.sorgera.com/docs/agents)
+- [Credit pricing](https://services.sorgera.com/pricing)
+- [Product privacy](https://services.sorgera.com/privacy)
+- [Security and data protection](https://services.sorgera.com/security)
