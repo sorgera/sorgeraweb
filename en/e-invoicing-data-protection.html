@@ -194,6 +194,25 @@
     <h2>Privacy contacts and enterprise requests</h2>
     <p>Sorgera Services is operated by Sorgera Yazılım Teknolojileri Anonim Şirketi. The product privacy policy explains data handling and provides contact information for privacy requests. Contact info@sorgera.com for data protection questions or enterprise DPA requests.</p>
     </article>
+    <section class="invoice-section container invoice-prose" id="data-flows" aria-labelledby="data-flows-heading">
+        <h2 id="data-flows-heading">What crosses each boundary</h2>
+        <p>Standard validation processes the document and returns the report. The optional assistant sends selected error context after a user starts it. A third-party agent handles its own copy of the input and response under that agent host’s configuration.</p>
+        <figure class="invoice-flow" id="assistant-flow" aria-labelledby="assistant-flow-caption">
+            <figcaption id="assistant-flow-caption">AI Assistant inside the validator</figcaption>
+            <p>The assistant starts after a user chooses to investigate a failed check.</p>
+            <ol>
+            <li><strong>Choose Analyze with AI</strong><span>Sign in and start the assistant from a failed Peppol or KSeF report.</span></li>
+            <li><strong>Prepare the error context</strong><span>The browser masks supported fields and extracts the relevant XML. The service applies an additional masking step.</span></li>
+            <li><strong>Get an explanation</strong><span>The model receives selected error context and can explain findings or suggest changes.</span></li>
+            <li><strong>Review and revalidate</strong><span>Inspect changes and run the rule-based validator on the revised XML.</span></li>
+            </ol>
+        </figure>
+<div class="invoice-actions">
+            <a href="e-invoicing-ai-assistant.html">AI Assistant</a>
+            <a href="e-invoicing-ai-agents.html">Connect an AI agent</a>
+            <a href="https://services.sorgera.com/security">Product security documentation</a>
+        </div>
+    </section>
 </main>
 
 <footer id="footer" class="sm-padding bg-dark">

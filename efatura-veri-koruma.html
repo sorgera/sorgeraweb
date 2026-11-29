@@ -193,6 +193,25 @@
     <h2>Gizlilik iletişimi</h2>
     <p>Sorgera Services, Sorgera Yazılım Teknolojileri Anonim Şirketi tarafından işletilir. Veri koruma veya kurumsal veri işleme sözleşmesi talepleri için info@sorgera.com adresini kullanabilirsiniz.</p>
     </article>
+    <section class="invoice-section container invoice-prose" id="data-flows" aria-labelledby="data-flows-heading">
+        <h2 id="data-flows-heading">Akışlarda hangi veriler işlenir?</h2>
+        <p>Standart doğrulama faturayı işleyip raporu döndürür. AI Assistant, kullanıcı başlattığında seçilen hata bağlamını analize gönderir. Harici bir ajan, kendi girdi ve çıktısını o ajan uygulamasının ayarlarına göre işler.</p>
+        <figure class="invoice-flow" id="assistant-flow" aria-labelledby="assistant-flow-caption">
+            <figcaption id="assistant-flow-caption">Doğrulayıcı içindeki AI Assistant</figcaption>
+            <p>Asistanı kullanıcı, başarısız bir doğrulama sonrasında başlatır.</p>
+            <ol>
+            <li><strong>Analyze with AI’ı seçin</strong><span>Oturum açıp hatalı Peppol veya KSeF doğrulama raporundan asistanı başlatın.</span></li>
+            <li><strong>Hata bağlamını hazırlayın</strong><span>Tarayıcı desteklenen alanları maskeler ve ilgili XML bölümünü seçer. Ürün sunucusu ek maskeleme uygular.</span></li>
+            <li><strong>Açıklamayı alın</strong><span>Model seçilen hata bağlamını alır. Bulguları açıklayabilir ve değişiklik önerebilir.</span></li>
+            <li><strong>Gözden geçirip tekrar doğrulayın</strong><span>Değişiklikleri inceleyin ve düzenlenen XML’i kural tabanlı doğrulayıcıdan geçirin.</span></li>
+            </ol>
+        </figure>
+<div class="invoice-actions">
+            <a href="efatura-ai-asistani.html">AI Assistant</a>
+            <a href="efatura-ai-ajanlari.html">Yapay zekâ ajanı bağlayın</a>
+            <a href="https://services.sorgera.com/security">Ürün güvenlik dokümanı</a>
+        </div>
+    </section>
 </main>
 
 <footer id="footer" class="sm-padding bg-dark">

@@ -193,6 +193,65 @@
     <h2>ERP ve ajan entegrasyonu</h2>
     <p>Örnek dosyaları tarayıcıda deneyin. Düzenli işlemler için ERP’nizden REST API’yi çağırın. Ajanlar rehberdeki yetkilendirme adımlarıyla desteklenen işlemlere MCP, REST veya CLI üzerinden erişebilir.</p>
     </article>
+    <section class="invoice-section container invoice-prose" id="processing-flows" aria-labelledby="processing-flows-heading">
+        <h2 id="processing-flows-heading">Fatura işlem akışları</h2>
+                <figure class="invoice-flow" id="validation-flow" aria-labelledby="validation-flow-caption">
+            <figcaption id="validation-flow-caption">Standart fatura doğrulaması</figcaption>
+            <p>Rapor şema ve iş kurallarıyla hazırlanır. Bu akışta dil modeli kullanılmaz.</p>
+            <ol>
+            <li><strong>XML veya desteklenen hibrit PDF</strong><span>Doğrulayıcı faturayı okur ve belge profilini belirler.</span></li>
+            <li><strong>Şema ve iş kuralları</strong><span>XSD yapıyı, ilgili kurallar da vergi ve satır toplamı gibi değerleri kontrol eder.</span></li>
+            <li><strong>Doğrulama raporu</strong><span>Rapor karşılanmayan kuralları ve faturadaki konumlarını gösterir.</span></li>
+            <li><strong>İnceleyin ve düzeltin</strong><span>Kaynak sistemdeki faturayı güncelleyip yeni çıktıyı doğrulayın.</span></li>
+            </ol>
+        </figure>
+        <figure class="invoice-flow" id="hybrid-flow" aria-labelledby="hybrid-flow-caption">
+            <figcaption id="hybrid-flow-caption">Hibrit fatura üretimi</figcaption>
+            <p>ZUGFeRD 2.5 veya Factur-X 1.09 faturasında okunabilir belgeyle yapılandırılmış veri aynı PDF/A-3B dosyasındadır.</p>
+            <ol>
+                <li><strong>Kaynak faturayı okuyun</strong><span>Seçilen aracın kabul ettiği XML biçiminden başlayın.</span></li>
+                <li><strong>CII verisini hazırlayın</strong><span>Gerekiyorsa UBL alanları CII’ye eşlenir ve seçilen profil uygulanır.</span></li>
+                <li><strong>PDF’yi oluşturup XML’i gömün</strong><span>Faturanın görünümü üretilir ve CII XML, PDF/A-3B içine eklenir.</span></li>
+                <li><strong>Hibrit faturayı alın</strong><span>Görünümü PDF’de, yapılandırılmış veriyi ilgili doğrulayıcıda kontrol edin.</span></li>
+            </ol>
+        </figure>
+        <figure class="invoice-flow" id="assistant-flow" aria-labelledby="assistant-flow-caption">
+            <figcaption id="assistant-flow-caption">Doğrulayıcı içindeki AI Assistant</figcaption>
+            <p>Asistanı kullanıcı, başarısız bir doğrulama sonrasında başlatır.</p>
+            <ol>
+            <li><strong>Analyze with AI’ı seçin</strong><span>Oturum açıp hatalı Peppol veya KSeF doğrulama raporundan asistanı başlatın.</span></li>
+            <li><strong>Hata bağlamını hazırlayın</strong><span>Tarayıcı desteklenen alanları maskeler ve ilgili XML bölümünü seçer. Ürün sunucusu ek maskeleme uygular.</span></li>
+            <li><strong>Açıklamayı alın</strong><span>Model seçilen hata bağlamını alır. Bulguları açıklayabilir ve değişiklik önerebilir.</span></li>
+            <li><strong>Gözden geçirip tekrar doğrulayın</strong><span>Değişiklikleri inceleyin ve düzenlenen XML’i kural tabanlı doğrulayıcıdan geçirin.</span></li>
+            </ol>
+        </figure>
+        <figure class="invoice-flow" id="agent-flow" aria-labelledby="agent-flow-caption">
+            <figcaption id="agent-flow-caption">Müşteri ajanının MCP çağrısı</figcaption>
+            <p>Ajan Sorgera aracını çağırır. Sorgera standart fatura işlemini çalıştırıp sonucu döndürür.</p>
+            <ol>
+            <li><strong>İşlemi seçin</strong><span>Ajan araçları keşfeder ve faturaya uygun doğrulayıcıyı veya dönüştürücüyü seçer.</span></li>
+            <li><strong>Yetkili istek gönderin</strong><span>Fatura işlemleri için ajanı çalıştıran uygulama MCP adresine Sorgera API tokenı gönderir.</span></li>
+            <li><strong>Ürün işlemi çalışır</strong><span>Sorgera doğrulama veya dönüşümü yapar. Krediye tabi işlemler hesap kredilerini kullanır.</span></li>
+            <li><strong>Yapılandırılmış sonuç alın</strong><span>Ajan doğrulama veya dönüşüm sonucunu bir sonraki adım için alır.</span></li>
+            </ol>
+        </figure>
+<div class="invoice-actions">
+            <a href="efatura-ai-asistani.html">AI Assistant</a>
+            <a href="efatura-ai-ajanlari.html">Yapay zekâ ajanı bağlayın</a>
+            <a href="https://services.sorgera.com/security">Ürün güvenlik dokümanı</a>
+        </div>
+    </section>
+    <section class="invoice-section container invoice-prose" id="implementation" aria-labelledby="implementation-heading">
+        <h2 id="implementation-heading">Kullanılan teknolojiler</h2>
+        <dl class="invoice-tool-list">
+            <dt>XML doğrulama</dt>
+            <dd>xmllint WASM, XML’i XSD şemasıyla kontrol eder. SaxonJS, seçilen profile ait Schematron kurallarını çalıştırır.</dd>
+            <dt>Dönüşüm ve PDF üretimi</dt>
+            <dd>UBL ve CII alanları hedef profile eşlenir. Araca göre pdfmake veya Cloud Run ile PDF üretilir. ZUGFeRD ve Factur-X çıktıları CII XML’i PDF/A-3B içine gömer.</dd>
+            <dt>Uygulama, kimlik ve veri</dt>
+            <dd>Next.js uygulaması Netlify üzerinde çalışır. Neon PostgreSQL hesap ve operasyon verilerini tutar. Ürün rol tabanlı yetki, TOTP, API tokenı ve OAuth 2.0 istemci kimliği destekler.</dd>
+        </dl>
+    </section>
 </main>
 
 <footer id="footer" class="sm-padding bg-dark">

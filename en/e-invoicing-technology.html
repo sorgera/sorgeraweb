@@ -197,6 +197,65 @@
     <h2>Plan for validation and credit usage</h2>
     <p>Use the supported-fields matrix when mapping ERP records to an invoice profile. Validate the mapped file against the rules required by the receiving system. The product pricing page lists current credit costs for each operation.</p>
     </article>
+    <section class="invoice-section container invoice-prose" id="processing-flows" aria-labelledby="processing-flows-heading">
+        <h2 id="processing-flows-heading">Invoice processing flows</h2>
+                <figure class="invoice-flow" id="validation-flow" aria-labelledby="validation-flow-caption">
+            <figcaption id="validation-flow-caption">Standard invoice validation</figcaption>
+            <p>The report comes from schema and business-rule checks. This path uses no language model.</p>
+            <ol>
+            <li><strong>XML or supported hybrid PDF</strong><span>The validator reads the invoice and identifies its document profile.</span></li>
+            <li><strong>Schema and business rules</strong><span>XSD checks document structure. Applicable rules check values such as tax and line totals.</span></li>
+            <li><strong>Validation report</strong><span>The result identifies failed rules and where to find them in the invoice.</span></li>
+            <li><strong>Review and revise</strong><span>Update the invoice in the source system and validate the new export.</span></li>
+            </ol>
+        </figure>
+        <figure class="invoice-flow" id="hybrid-flow" aria-labelledby="hybrid-flow-caption">
+            <figcaption id="hybrid-flow-caption">Hybrid invoice conversion</figcaption>
+            <p>For ZUGFeRD 2.5 or Factur-X 1.09, one PDF/A-3B file carries the visible invoice and its structured data.</p>
+            <ol>
+                <li><strong>Read the source invoice</strong><span>Use the XML format accepted by the selected converter.</span></li>
+                <li><strong>Prepare CII data</strong><span>Map UBL to CII where required and apply the selected profile.</span></li>
+                <li><strong>Render and embed</strong><span>Generate the visible invoice and attach the CII XML inside the PDF/A-3B.</span></li>
+                <li><strong>Return the hybrid invoice</strong><span>Open the PDF to review the invoice and use the profile validator to check its structured data.</span></li>
+            </ol>
+        </figure>
+        <figure class="invoice-flow" id="assistant-flow" aria-labelledby="assistant-flow-caption">
+            <figcaption id="assistant-flow-caption">AI Assistant inside the validator</figcaption>
+            <p>The assistant starts after a user chooses to investigate a failed check.</p>
+            <ol>
+            <li><strong>Choose Analyze with AI</strong><span>Sign in and start the assistant from a failed Peppol or KSeF report.</span></li>
+            <li><strong>Prepare the error context</strong><span>The browser masks supported fields and extracts the relevant XML. The service applies an additional masking step.</span></li>
+            <li><strong>Get an explanation</strong><span>The model receives selected error context and can explain findings or suggest changes.</span></li>
+            <li><strong>Review and revalidate</strong><span>Inspect changes and run the rule-based validator on the revised XML.</span></li>
+            </ol>
+        </figure>
+        <figure class="invoice-flow" id="agent-flow" aria-labelledby="agent-flow-caption">
+            <figcaption id="agent-flow-caption">A customer’s agent using MCP</figcaption>
+            <p>The customer’s agent calls the Sorgera tool. Sorgera runs the standard invoice operation and returns the result.</p>
+            <ol>
+            <li><strong>Choose an operation</strong><span>The agent discovers tools and selects the right validator or converter for the file.</span></li>
+            <li><strong>Send an authorized request</strong><span>For invoice operations, the agent host supplies a Sorgera API token to the MCP endpoint.</span></li>
+            <li><strong>Run the product tool</strong><span>Sorgera applies the requested check or conversion. Applicable operations use account credits.</span></li>
+            <li><strong>Return a structured result</strong><span>The agent receives the validation or conversion result for the next step in the workflow.</span></li>
+            </ol>
+        </figure>
+<div class="invoice-actions">
+            <a href="e-invoicing-ai-assistant.html">AI Assistant</a>
+            <a href="e-invoicing-ai-agents.html">Connect an AI agent</a>
+            <a href="https://services.sorgera.com/security">Product security documentation</a>
+        </div>
+    </section>
+    <section class="invoice-section container invoice-prose" id="implementation" aria-labelledby="implementation-heading">
+        <h2 id="implementation-heading">Technology stack</h2>
+        <dl class="invoice-tool-list">
+            <dt>XML validation</dt>
+            <dd>xmllint WASM checks XML against XSD. SaxonJS runs applicable Schematron rule packs for the selected profile.</dd>
+            <dt>Conversion and rendering</dt>
+            <dd>UBL and CII mappings transform invoice fields into the output profile. The PDF pipeline uses pdfmake or Cloud Run rendering, depending on the tool. Hybrid ZUGFeRD and Factur-X outputs embed CII in PDF/A-3B.</dd>
+            <dt>Application, identity and data</dt>
+            <dd>Next.js on Netlify serves the application. Neon PostgreSQL stores account and operational data. The product supports role-based access, TOTP, API tokens and OAuth 2.0 client credentials.</dd>
+        </dl>
+    </section>
 </main>
 
 <footer id="footer" class="sm-padding bg-dark">

@@ -12,12 +12,21 @@
 
 - [E-invoicing tools](https://www.sorgera.com/en/e-invoicing-tools.html): Use cases for Peppol, PINT, ZUGFeRD 2.5, XRechnung, Factur-X 1.09, KSeF FA(3) and CII-to-UBL conversion.
 - [Sample invoices](https://www.sorgera.com/en/e-invoice-examples.html): Synthetic XML invoices, PDF outputs and hybrid invoices for testing.
-- [Technology and integration](https://www.sorgera.com/en/e-invoicing-technology.html): XML validation, hybrid invoice formats, ERP integration and agent workflows.
+- [Technology and processing flows](https://www.sorgera.com/en/e-invoicing-technology.html#processing-flows): Standard validation, optional AI analysis and an external agent’s MCP request.
 - [Privacy and data protection](https://www.sorgera.com/en/e-invoicing-data-protection.html): How standard invoice operations, accounts and optional AI analysis handle data.
+- [AI Assistant](https://www.sorgera.com/en/e-invoicing-ai-assistant.html): Optional error explanations and suggested changes inside the Peppol and KSeF validators.
 - [E-fatura araçları](https://www.sorgera.com/efatura-araclari.html)
 - [Örnek faturalar](https://www.sorgera.com/efatura-ornekleri.html)
-- [API documentation](https://services.sorgera.com/docs)
-- [Agent and MCP integration](https://services.sorgera.com/docs/agents)
 - [Credit pricing](https://services.sorgera.com/pricing)
 - [Product privacy](https://services.sorgera.com/privacy)
 - [Security and data protection](https://services.sorgera.com/security)
+
+## Connect a tool-capable agent
+
+- [AI agent setup](https://www.sorgera.com/en/e-invoicing-ai-agents.html): Connection details, tool names, sample workflows and credential requirements.
+- [MCP server](https://services.sorgera.com/api/mcp): Remote Streamable HTTP. Tool discovery, recipient lookup and release notes are public. Use a Sorgera API token in the Authorization Bearer header for invoice validation, conversion or account credit balance.
+- [Product documentation for agents](https://services.sorgera.com/docs/agents): MCP, REST and CLI.
+- [OpenAPI specification](https://services.sorgera.com/openapi.json): REST operations and request formats.
+- [Authentication](https://services.sorgera.com/docs/auth): Create and use a credential.
+- [Current credit rates](https://services.sorgera.com/api/credit-rates): Current rates as JSON.
+- [Product discovery file](https://services.sorgera.com/llms.txt): Source URLs for the services platform.
