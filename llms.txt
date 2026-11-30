@@ -27,6 +27,7 @@
 - [MCP server](https://services.sorgera.com/api/mcp): Remote Streamable HTTP. Tool discovery, recipient lookup and release notes are public. Use a Sorgera API token in the Authorization Bearer header for invoice validation, conversion or account credit balance.
 - [Product documentation for agents](https://services.sorgera.com/docs/agents): MCP, REST and CLI.
 - [OpenAPI specification](https://services.sorgera.com/openapi.json): REST operations and request formats.
+- [V3 API guide](https://services.sorgera.com/docs/v3): Endpoint selection, PDF attachment handling and reproducible test data.
 - [Authentication](https://services.sorgera.com/docs/auth): Create and use a credential.
 - [Current credit rates](https://services.sorgera.com/api/credit-rates): Current rates as JSON.
 - [Product discovery file](https://services.sorgera.com/llms.txt): Source URLs for the services platform.
