@@ -262,6 +262,36 @@
         </div>
     </section>
 
+    <section class="invoice-section container" id="pdf-comparison" aria-labelledby="pdf-comparison-heading">
+        <h2 id="pdf-comparison-heading">Aynı faturadan çıkan dört PDF’yi karşılaştırın</h2>
+        <p>Örnek UBL’de teslim kabul belgesi bir Base64 PDF eki olarak yer alıyor. Sorgera çıktılarının ek panelinde hangi dosyaları içerdiklerini görebilirsiniz.</p>
+        <div class="invoice-grid">
+            <article class="invoice-card">
+                <h3>Markasız karşılaştırma örneği</h3>
+                <p>Bu karşılaştırma için hazırladığımız temsili PDF. Temel bir fatura önizlemesindeki satırları ve ödenecek tutarı gösterir.</p>
+                <div class="invoice-actions"><a href="data/invoice-examples/v3/reference-visualization.pdf">Markasız örnek PDF’yi aç</a></div>
+            </article>
+            <article class="invoice-card">
+                <h3>Sorgera Peppol V2</h3>
+                <p>Yerelleştirilmiş PDF ve ek panelinde orijinal teslim kabul belgesi.</p>
+                <div class="invoice-actions"><a href="data/invoice-examples/v3/peppol-v2.pdf">Peppol V2 PDF’yi aç</a></div>
+            </article>
+            <article class="invoice-card">
+                <h3>Sorgera ZUGFeRD 2.5</h3>
+                <p>Almanca DIN 5008 görünümü, yapılandırılmış CII ve orijinal teslim kabul belgesi.</p>
+                <div class="invoice-actions"><a href="data/invoice-examples/v3/zugferd-2.5.pdf">ZUGFeRD PDF’yi aç</a></div>
+            </article>
+            <article class="invoice-card">
+                <h3>Sorgera Factur-X 1.09</h3>
+                <p>Fransızca görünüm, yapılandırılmış CII ve orijinal teslim kabul belgesi.</p>
+                <div class="invoice-actions"><a href="data/invoice-examples/v3/factur-x-1.09.pdf">Factur-X PDF’yi aç</a></div>
+            </article>
+        </div>
+        <p class="invoice-actions">
+            <a href="data/invoice-examples/v3/source-ubl.xml" download>Kaynak UBL’yi indir</a>
+            <a href="data/invoice-examples/v3/supporting-document.pdf" download>Orijinal eki indir</a>
+        </p>
+    </section>
     <section class="invoice-section container" aria-labelledby="validation-demo">
         <h2 id="validation-demo">Hatalı faturayı doğrulamayı deneyin</h2>
         <p>Bu Peppol örneğinde fatura satırlarının toplamı, belgede belirtilen satır toplamıyla uyuşmaz. Doğrulama raporunda BR-CO-10 hatasını görmek için dosyayı yükleyin.</p>

@@ -99,7 +99,7 @@
             </cac:PartyTaxScheme>
             <cac:PartyLegalEntity>
                 <cbc:RegistrationName>München Tech GmbH</cbc:RegistrationName>
-                <cbc:CompanyID schemeID="0002">HRB123456</cbc:CompanyID>
+                <cbc:CompanyID>HRB123456</cbc:CompanyID>
                 <cbc:CompanyLegalForm>GmbH</cbc:CompanyLegalForm>
             </cac:PartyLegalEntity>
             <cac:Contact>
@@ -139,7 +139,7 @@
             </cac:PartyTaxScheme>
             <cac:PartyLegalEntity>
                 <cbc:RegistrationName>Berlin Handel Aktiengesellschaft</cbc:RegistrationName>
-                <cbc:CompanyID schemeID="0002">HRB98765</cbc:CompanyID>
+                <cbc:CompanyID>HRB98765</cbc:CompanyID>
             </cac:PartyLegalEntity>
             <cac:Contact>
                 <cbc:Name>Erika Musterfrau</cbc:Name>

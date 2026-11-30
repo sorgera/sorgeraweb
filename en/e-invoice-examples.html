@@ -263,6 +263,36 @@
         </div>
     </section>
 
+    <section class="invoice-section container" id="pdf-comparison" aria-labelledby="pdf-comparison-heading">
+        <h2 id="pdf-comparison-heading">Compare four PDFs from the same invoice</h2>
+        <p>The sample UBL contains a delivery acceptance PDF as a Base64 attachment. Open the Sorgera outputs’ attachments panels to see which files are available.</p>
+        <div class="invoice-grid">
+            <article class="invoice-card">
+                <h3>Unbranded comparison sample</h3>
+                <p>A synthetic PDF we made for this comparison. It shows what a basic invoice preview contains, including invoice lines and the amount due.</p>
+                <div class="invoice-actions"><a href="../data/invoice-examples/v3/reference-visualization.pdf">Open unbranded sample PDF</a></div>
+            </article>
+            <article class="invoice-card">
+                <h3>Sorgera Peppol V2</h3>
+                <p>A localized invoice PDF with the original delivery note in the attachments panel.</p>
+                <div class="invoice-actions"><a href="../data/invoice-examples/v3/peppol-v2.pdf">Open Peppol V2 PDF</a></div>
+            </article>
+            <article class="invoice-card">
+                <h3>Sorgera ZUGFeRD 2.5</h3>
+                <p>German DIN 5008 layout with structured CII and the original delivery note attached.</p>
+                <div class="invoice-actions"><a href="../data/invoice-examples/v3/zugferd-2.5.pdf">Open ZUGFeRD PDF</a></div>
+            </article>
+            <article class="invoice-card">
+                <h3>Sorgera Factur-X 1.09</h3>
+                <p>French layout with structured CII and the original delivery note attached.</p>
+                <div class="invoice-actions"><a href="../data/invoice-examples/v3/factur-x-1.09.pdf">Open Factur-X PDF</a></div>
+            </article>
+        </div>
+        <p class="invoice-actions">
+            <a href="../data/invoice-examples/v3/source-ubl.xml" download>Download the source UBL</a>
+            <a href="../data/invoice-examples/v3/supporting-document.pdf" download>Download the original attachment</a>
+        </p>
+    </section>
     <section class="invoice-section container" aria-labelledby="validation-demo">
         <h2 id="validation-demo">Try a validation error</h2>
         <p>This Peppol sample contains a line total that disagrees with the sum of its lines. Upload it to see the BR-CO-10 error in the validation report.</p>
