@@ -20,6 +20,7 @@
     <meta property="og:url" content="https://www.sorgera.com/en/e-invoicing-tools.html">
     <meta property="og:locale" content="en_GB">
     <script type="application/ld+json">{"@context": "https://schema.org", "@type": "CollectionPage", "name": "International e-invoicing tools", "description": "Check an e-invoice, find errors or convert it to the format your customer needs. Explore tools for Peppol, ZUGFeRD, Factur-X, KSeF and regional PINT specifications.", "url": "https://www.sorgera.com/en/e-invoicing-tools.html", "inLanguage": "en", "publisher": {"@type": "Organization", "@id": "https://services.sorgera.com/#organization", "name": "Sorgera", "legalName": "Sorgera Yazılım Teknolojileri Anonim Şirketi", "url": "https://www.sorgera.com/"}}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "VideoObject", "name": "Sorgera Services Platform Overview", "description": "Multi-standard XML validation, Hybrid PDF/A-3B conversion, and zero data retention across 11 global mandates.", "thumbnailUrl": "https://www.sorgera.com/assets/videos/sorgera-platform-overview-poster.jpg", "contentUrl": "https://www.sorgera.com/assets/videos/sorgera-platform-overview.mp4", "uploadDate": "2026-12-09", "duration": "PT60S"}, {"@type": "VideoObject", "name": "Sorgera Studio Visual Invoice PDF Designer", "description": "4-standard single templates, custom brand styling, Arabic RTL, and signed .sgtpl bundles.", "thumbnailUrl": "https://www.sorgera.com/assets/videos/sorgera-studio-overview-poster.jpg", "contentUrl": "https://www.sorgera.com/assets/videos/sorgera-studio-overview.mp4", "uploadDate": "2026-12-09", "duration": "PT30S"}, {"@type": "VideoObject", "name": "Sorgera On-Premise Enterprise v1.1.1", "description": "Rust native PDF/A-3B at 40.9 PDF/s and 176 offline validation rules inside your own firewall.", "thumbnailUrl": "https://www.sorgera.com/assets/videos/sorgera-on-premise-overview-poster.jpg", "contentUrl": "https://www.sorgera.com/assets/videos/sorgera-on-premise-overview.mp4", "uploadDate": "2026-12-09", "duration": "PT60S"}]}</script>
 
     <!-- Google font -->
     <link href="https://fonts.googleapis.com/css?family=Montserrat:400,700%7CVarela+Round" rel="stylesheet">
@@ -172,10 +173,143 @@
 <main id="main" class="invoice-site">
     <section class="invoice-intro">
         <div class="container">
-            <p class="invoice-kicker">Sorgera Services</p>
-            <p>Check an e-invoice, find errors or convert it to the format your customer needs. Explore tools for Peppol, ZUGFeRD, Factur-X, KSeF and regional PINT specifications.</p>
-            <div class="invoice-actions"><a href="e-invoice-examples.html" class="invoice-button">Browse sample files</a>
-                    <a href="https://services.sorgera.com/">Open Sorgera Services</a></div>
+            <p class="invoice-kicker">Sorgera Services · Cloud &amp; On-Premise v1.1.1</p>
+            <p>Check an e-invoice, find errors or convert it to the format your customer needs. Explore tools for Peppol, ZUGFeRD, Factur-X, KSeF and regional PINT specifications, design templates in Sorgera Studio, or deploy On-Premise Enterprise behind your firewall.</p>
+            <div class="invoice-actions">
+                <a href="https://services.sorgera.com/studio" class="invoice-button" target="_blank" rel="noopener">Launch Sorgera Studio</a>
+                <a href="https://services.sorgera.com/on-premise" class="invoice-button-outline" target="_blank" rel="noopener">On-Premise Enterprise</a>
+                <a href="../assets/on-premise/Sorgera-Enterprise-One-Pager.pdf" class="invoice-button-outline" target="_blank" rel="noopener">Enterprise One-Pager PDF</a>
+                <a href="e-invoice-examples.html">Browse sample files</a>
+                <a href="https://services.sorgera.com/" target="_blank" rel="noopener">Open Sorgera Services</a>
+            </div>
+        </div>
+    </section>
+    <section class="invoice-section container" aria-labelledby="walkthrough-videos">
+        <h2 id="walkthrough-videos">Product Walkthrough Videos</h2>
+        <p>See how Sorgera Services validators, the Sorgera Studio PDF template designer, and the air-gapped On-Premise Enterprise engine work end-to-end.</p>
+        <div class="invoice-video-grid">
+            <article class="invoice-video-card">
+                <video class="invoice-video-player" controls playsinline preload="metadata" poster="../assets/videos/sorgera-platform-overview-poster.jpg">
+                    <source src="../assets/videos/sorgera-platform-overview.mp4" type="video/mp4">
+                </video>
+                <div class="invoice-video-body">
+                    <div class="invoice-video-meta">
+                        <span class="invoice-video-tag">PLATFORM</span>
+                        <span class="invoice-video-duration">60s</span>
+                    </div>
+                    <h3>Sorgera Services Overview</h3>
+                    <p>Instant validation across 11 global standards, Hybrid PDF/A-3B output, 100% mandatory field coverage, and stateless cloud processing.</p>
+                    <div class="invoice-video-links">
+                        <a href="https://services.sorgera.com/" target="_blank" rel="noopener">Open Platform</a>
+                        <a href="https://services.sorgera.com/field-coverage" target="_blank" rel="noopener">Field Coverage</a>
+                    </div>
+                </div>
+            </article>
+            <article class="invoice-video-card">
+                <video class="invoice-video-player" controls playsinline preload="metadata" poster="../assets/videos/sorgera-studio-overview-poster.jpg">
+                    <source src="../assets/videos/sorgera-studio-overview.mp4" type="video/mp4">
+                </video>
+                <div class="invoice-video-body">
+                    <div class="invoice-video-meta">
+                        <span class="invoice-video-tag">SORGERA STUDIO</span>
+                        <span class="invoice-video-duration">30s</span>
+                    </div>
+                    <h3>Visual Invoice PDF Designer</h3>
+                    <p>Customize colors, logos, 13 languages, and Arabic RTL without logging in, then export signed .sgtpl bundles for API or Desktop.</p>
+                    <div class="invoice-video-links">
+                        <a href="https://services.sorgera.com/studio" target="_blank" rel="noopener">Launch Studio</a>
+                    </div>
+                </div>
+            </article>
+            <article class="invoice-video-card">
+                <video class="invoice-video-player" controls playsinline preload="metadata" poster="../assets/videos/sorgera-on-premise-overview-poster.jpg">
+                    <source src="../assets/videos/sorgera-on-premise-overview.mp4" type="video/mp4">
+                </video>
+                <div class="invoice-video-body">
+                    <div class="invoice-video-meta">
+                        <span class="invoice-video-tag">ON-PREMISE v1.1.1</span>
+                        <span class="invoice-video-duration">60s</span>
+                    </div>
+                    <h3>Private Network Engine</h3>
+                    <p>Deploy Rust-powered PDF/A-3B (40.9 PDF/s) and 176 offline rules via Docker or Windows Desktop with zero outbound invoice data.</p>
+                    <div class="invoice-video-links">
+                        <a href="https://services.sorgera.com/on-premise" target="_blank" rel="noopener">Request Demo</a>
+                        <a href="../assets/on-premise/Sorgera-Enterprise-One-Pager.pdf" target="_blank" rel="noopener">One-Pager PDF</a>
+                    </div>
+                </div>
+            </article>
+        </div>
+    </section>
+    <section class="invoice-section container" aria-labelledby="real-pdf-outputs">
+        <h2 id="real-pdf-outputs">Real Invoice PDF Outputs</h2>
+        <p>Inspect sample PDF and Hybrid PDF/A-3B documents rendered directly from XML by Sorgera Studio and our vector PDF engine.</p>
+        <div class="invoice-pdf-grid">
+            <article class="invoice-pdf-card">
+                <a class="invoice-pdf-thumb" href="../assets/pdf-outputs/germany-zugferd-din5008.png" target="_blank" rel="noopener">
+                    <img src="../assets/pdf-outputs/germany-zugferd-din5008.png" alt="Germany ZUGFeRD 2.5 DIN 5008 PDF Invoice Sample" loading="lazy">
+                </a>
+                <div class="invoice-pdf-meta">
+                    <h3>ZUGFeRD 2.5 · DIN 5008</h3>
+                    <p>Hybrid PDF/A-3B with embedded factur-x.xml and EPC GiroCode SEPA payment QR.</p>
+                    <div class="invoice-actions">
+                        <a href="../assets/pdf-outputs/germany-zugferd-din5008.png" target="_blank" rel="noopener">View Full Size</a>
+                    </div>
+                </div>
+            </article>
+            <article class="invoice-pdf-card">
+                <a class="invoice-pdf-thumb" href="../assets/pdf-outputs/uae-pint-ae-rtl.png" target="_blank" rel="noopener">
+                    <img src="../assets/pdf-outputs/uae-pint-ae-rtl.png" alt="UAE PINT AE Bilingual Arabic RTL PDF Invoice Sample" loading="lazy">
+                </a>
+                <div class="invoice-pdf-meta">
+                    <h3>UAE PINT AE · Arabic RTL</h3>
+                    <p>Full BTAE tax extensions rendered cleanly with bilingual Arabic RTL typography.</p>
+                    <div class="invoice-actions">
+                        <a href="../assets/pdf-outputs/uae-pint-ae-rtl.png" target="_blank" rel="noopener">View Full Size</a>
+                    </div>
+                </div>
+            </article>
+            <article class="invoice-pdf-card">
+                <a class="invoice-pdf-thumb" href="../assets/pdf-outputs/france-facturx-ctc.png" target="_blank" rel="noopener">
+                    <img src="../assets/pdf-outputs/france-facturx-ctc.png" alt="France Factur-X 1.09 FR CTC PDF Invoice Sample" loading="lazy">
+                </a>
+                <div class="invoice-pdf-meta">
+                    <h3>Factur-X 1.09 · FR CTC</h3>
+                    <p>FNFE V1.4.0.04 EXTENDED-CTC-FR compliant Hybrid PDF/A-3B with SIREN/SIRET fields.</p>
+                    <div class="invoice-actions">
+                        <a href="../assets/pdf-outputs/france-facturx-ctc.png" target="_blank" rel="noopener">View Full Size</a>
+                    </div>
+                </div>
+            </article>
+            <article class="invoice-pdf-card">
+                <a class="invoice-pdf-thumb" href="../assets/pdf-outputs/peppol-bis3-executive.png" target="_blank" rel="noopener">
+                    <img src="../assets/pdf-outputs/peppol-bis3-executive.png" alt="Peppol BIS 3.0 and 3.1 PDF Invoice Sample" loading="lazy">
+                </a>
+                <div class="invoice-pdf-meta">
+                    <h3>Peppol BIS 3.0 / 3.1</h3>
+                    <p>Human-readable invoice PDFs in 13 languages preserving all binary UBL attachments.</p>
+                    <div class="invoice-actions">
+                        <a href="../assets/pdf-outputs/peppol-bis3-executive.png" target="_blank" rel="noopener">View Full Size</a>
+                    </div>
+                </div>
+            </article>
+        </div>
+        <div class="invoice-actions" style="margin-top: 18px;">
+            <a href="https://services.sorgera.com/studio" class="invoice-button" target="_blank" rel="noopener">Design Your Template in Studio</a>
+            <a href="https://services.sorgera.com/field-coverage" class="invoice-button-outline" target="_blank" rel="noopener">100% Mandatory Field Coverage</a>
+        </div>
+    </section>
+    <section class="invoice-section container" aria-labelledby="on-premise-enterprise">
+        <div class="invoice-enterprise-band">
+            <div>
+                <p class="invoice-kicker">ON-PREMISE ENTERPRISE v1.1.1 · SAP PARTNER OPEN ECOSYSTEM</p>
+                <h2 id="on-premise-enterprise">Complete Data Sovereignty Inside Your SAP &amp; ERP Network</h2>
+                <p>Deploy Sorgera On-Premise Enterprise via shell-less Linux Distroless Docker containers or Windows Desktop (Sorgera E-Invoice Studio). Powered by Rust NAPI-RS (40.9 ZUGFeRD PDF/s) and 176 offline validation rules with zero outbound invoice uploads and contract-tailored offline or air-gapped Ed25519 licensing.</p>
+            </div>
+            <div class="invoice-enterprise-actions">
+                <a href="https://services.sorgera.com/on-premise" class="invoice-button" target="_blank" rel="noopener">Request On-Premise Demo</a>
+                <a href="../assets/on-premise/Sorgera-Enterprise-One-Pager.pdf" class="invoice-button-outline-dark" target="_blank" rel="noopener">Download One-Pager PDF</a>
+                <a href="mailto:info@sorgera.com?subject=Sorgera%20On-Premise%20Enterprise" class="invoice-button-outline-dark">info@sorgera.com</a>
+            </div>
         </div>
     </section>
     <section class="invoice-section container" aria-labelledby="invoice-options">

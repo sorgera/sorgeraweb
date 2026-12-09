@@ -15,6 +15,11 @@
 - [Technology and processing flows](https://www.sorgera.com/en/e-invoicing-technology.html#processing-flows): Standard validation, optional AI analysis and an external agent’s MCP request.
 - [Privacy and data protection](https://www.sorgera.com/en/e-invoicing-data-protection.html): How standard invoice operations, accounts and optional AI analysis handle data.
 - [AI Assistant](https://www.sorgera.com/en/e-invoicing-ai-assistant.html): Optional error explanations and suggested changes inside the Peppol and KSeF validators.
+- [Sorgera Studio (Visual PDF Designer)](https://services.sorgera.com/studio): Interactive Guest Try Mode across 4 regional standards and signed `.sgtpl` template export.
+- [On-Premise Enterprise v1.1.1](https://services.sorgera.com/on-premise): Air-gapped Rust PDF/A-3B & validation engine (`40.9 PDF/s`, Windows Desktop & Distroless Docker).
+- [Field Coverage Matrix](https://services.sorgera.com/field-coverage): 100% mandatory visual field coverage across 7 standards.
+- [Enterprise One-Pager PDF](https://www.sorgera.com/assets/on-premise/Sorgera-Enterprise-One-Pager.pdf): Printable architecture and SLA overview (`info@sorgera.com`).
+- [Walkthrough Videos (MP4)](https://www.sorgera.com/assets/videos/sorgera-platform-overview.mp4): Platform (60s), [Sorgera Studio (30s)](https://www.sorgera.com/assets/videos/sorgera-studio-overview.mp4), and [On-Premise Enterprise (60s)](https://www.sorgera.com/assets/videos/sorgera-on-premise-overview.mp4).
 - [E-fatura araçları](https://www.sorgera.com/efatura-araclari.html)
 - [Örnek faturalar](https://www.sorgera.com/efatura-ornekleri.html)
 - [Credit pricing](https://services.sorgera.com/pricing)
@@ -30,4 +35,5 @@
 - [V3 API guide](https://services.sorgera.com/docs/v3): Endpoint selection, PDF attachment handling and reproducible test data.
 - [Authentication](https://services.sorgera.com/docs/auth): Create and use a credential.
 - [Current credit rates](https://services.sorgera.com/api/credit-rates): Current rates as JSON.
+- [Contact (Sales, Support & Security)](mailto:info@sorgera.com): `info@sorgera.com`
 - [Product discovery file](https://services.sorgera.com/llms.txt): Source URLs for the services platform.

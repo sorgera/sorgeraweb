@@ -20,6 +20,7 @@
     <meta property="og:url" content="https://www.sorgera.com/efatura-araclari.html">
     <meta property="og:locale" content="tr_TR">
     <script type="application/ld+json">{"@context": "https://schema.org", "@type": "CollectionPage", "name": "Uluslararası e-fatura araçları", "description": "Elinizdeki e-faturayı kontrol edin, hataları bulun veya müşterinizin istediği formata dönüştürün. Peppol, ZUGFeRD, Factur-X, KSeF ve ülkeye özel PINT araçlarını keşfedin.", "url": "https://www.sorgera.com/efatura-araclari.html", "inLanguage": "tr", "publisher": {"@type": "Organization", "@id": "https://services.sorgera.com/#organization", "name": "Sorgera", "legalName": "Sorgera Yazılım Teknolojileri Anonim Şirketi", "url": "https://www.sorgera.com/"}}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "VideoObject", "name": "Sorgera Services Platform Tanıtımı", "description": "11 e-fatura standardında doğrulama, PDF/A-3B dönüştürme ve sıfır veri saklama.", "thumbnailUrl": "https://www.sorgera.com/assets/videos/sorgera-platform-overview-poster.jpg", "contentUrl": "https://www.sorgera.com/assets/videos/sorgera-platform-overview.mp4", "uploadDate": "2026-12-09", "duration": "PT60S"}, {"@type": "VideoObject", "name": "Sorgera Studio Görsel Fatura PDF Tasarımcısı", "description": "4 standart tek şablon, marka renkleri, logo ve imzalı .sgtpl dışa aktarma.", "thumbnailUrl": "https://www.sorgera.com/assets/videos/sorgera-studio-overview-poster.jpg", "contentUrl": "https://www.sorgera.com/assets/videos/sorgera-studio-overview.mp4", "uploadDate": "2026-12-09", "duration": "PT30S"}, {"@type": "VideoObject", "name": "Sorgera On-Premise Enterprise v1.1.1", "description": "Rust NAPI-RS motoruyla saniyede 40.9 ZUGFeRD PDF/A-3B çıktısı ve 176 çevrimdışı kural.", "thumbnailUrl": "https://www.sorgera.com/assets/videos/sorgera-on-premise-overview-poster.jpg", "contentUrl": "https://www.sorgera.com/assets/videos/sorgera-on-premise-overview.mp4", "uploadDate": "2026-12-09", "duration": "PT60S"}]}</script>
     <!-- Google font -->
     <link href="https://fonts.googleapis.com/css?family=Montserrat:400,700%7CVarela+Round" rel="stylesheet">
 
@@ -171,10 +172,143 @@
 <main id="main" class="invoice-site">
     <section class="invoice-intro">
         <div class="container">
-            <p class="invoice-kicker">Sorgera Services</p>
-            <p>Elinizdeki e-faturayı kontrol edin, hataları bulun veya müşterinizin istediği formata dönüştürün. Peppol, ZUGFeRD, Factur-X, KSeF ve ülkeye özel PINT araçlarını keşfedin.</p>
-            <div class="invoice-actions"><a href="efatura-ornekleri.html" class="invoice-button">Örnek dosyaları incele</a>
-                    <a href="https://services.sorgera.com/">Sorgera Services’i aç</a></div>
+            <p class="invoice-kicker">Sorgera Services · Cloud &amp; On-Premise v1.1.1</p>
+            <p>Elinizdeki e-faturayı kontrol edin, hataları bulun veya müşterinizin istediği formata dönüştürün. Peppol, ZUGFeRD, Factur-X, KSeF ve ülkeye özel PINT araçlarını keşfedin; Sorgera Studio veya On-Premise Enterprise ile kendi ağınızda çalıştırın.</p>
+            <div class="invoice-actions">
+                <a href="https://services.sorgera.com/studio" class="invoice-button" target="_blank" rel="noopener">Sorgera Studio&#39;yu Dene</a>
+                <a href="https://services.sorgera.com/on-premise" class="invoice-button-outline" target="_blank" rel="noopener">On-Premise Enterprise</a>
+                <a href="assets/on-premise/Sorgera-Enterprise-One-Pager.pdf" class="invoice-button-outline" target="_blank" rel="noopener">Enterprise One-Pager PDF</a>
+                <a href="efatura-ornekleri.html">Örnek dosyaları incele</a>
+                <a href="https://services.sorgera.com/" target="_blank" rel="noopener">Sorgera Services&#39;i aç</a>
+            </div>
+        </div>
+    </section>
+    <section class="invoice-section container" aria-labelledby="walkthrough-videos">
+        <h2 id="walkthrough-videos">Ürün Tanıtım Videoları</h2>
+        <p>Sorgera Services bulut araçlarını, Sorgera Studio görsel PDF şablon tasarımcısını ve şirket içi On-Premise Enterprise motorunu kısa tanıtım videolarıyla inceleyin.</p>
+        <div class="invoice-video-grid">
+            <article class="invoice-video-card">
+                <video class="invoice-video-player" controls playsinline preload="metadata" poster="assets/videos/sorgera-platform-overview-poster.jpg">
+                    <source src="assets/videos/sorgera-platform-overview.mp4" type="video/mp4">
+                </video>
+                <div class="invoice-video-body">
+                    <div class="invoice-video-meta">
+                        <span class="invoice-video-tag">PLATFORM</span>
+                        <span class="invoice-video-duration">60 sn</span>
+                    </div>
+                    <h3>Sorgera Services Genel Bakış</h3>
+                    <p>11 standartta anlık XML doğrulama, PDF/A-3B dönüştürme, %100 zorunlu alan kapsamı ve sıfır fatura saklama mimarisi.</p>
+                    <div class="invoice-video-links">
+                        <a href="https://services.sorgera.com/" target="_blank" rel="noopener">Platformu Aç</a>
+                        <a href="https://services.sorgera.com/field-coverage" target="_blank" rel="noopener">Alan Kapsamı</a>
+                    </div>
+                </div>
+            </article>
+            <article class="invoice-video-card">
+                <video class="invoice-video-player" controls playsinline preload="metadata" poster="assets/videos/sorgera-studio-overview-poster.jpg">
+                    <source src="assets/videos/sorgera-studio-overview.mp4" type="video/mp4">
+                </video>
+                <div class="invoice-video-body">
+                    <div class="invoice-video-meta">
+                        <span class="invoice-video-tag">SORGERA STUDIO</span>
+                        <span class="invoice-video-duration">30 sn</span>
+                    </div>
+                    <h3>Görsel Fatura PDF Tasarımcısı</h3>
+                    <p>Kayıt olmadan marka rengi, logo yerleşimi, 13 dil ve Arapça RTL düzeni tasarlayın; imzalı .sgtpl dosyasını dışa aktarın.</p>
+                    <div class="invoice-video-links">
+                        <a href="https://services.sorgera.com/studio" target="_blank" rel="noopener">Studio&#39;yu Dene</a>
+                    </div>
+                </div>
+            </article>
+            <article class="invoice-video-card">
+                <video class="invoice-video-player" controls playsinline preload="metadata" poster="assets/videos/sorgera-on-premise-overview-poster.jpg">
+                    <source src="assets/videos/sorgera-on-premise-overview.mp4" type="video/mp4">
+                </video>
+                <div class="invoice-video-body">
+                    <div class="invoice-video-meta">
+                        <span class="invoice-video-tag">ON-PREMISE v1.1.1</span>
+                        <span class="invoice-video-duration">60 sn</span>
+                    </div>
+                    <h3>Kurumsal Şirket İçi Motor</h3>
+                    <p>SAP ve ERP ağınızda 40.9 PDF/sn Rust hızıyla çevrimdışı çalışır; hiçbir fatura verisi şirket dışına çıkmaz.</p>
+                    <div class="invoice-video-links">
+                        <a href="https://services.sorgera.com/on-premise" target="_blank" rel="noopener">Demo Talep Et</a>
+                        <a href="assets/on-premise/Sorgera-Enterprise-One-Pager.pdf" target="_blank" rel="noopener">One-Pager PDF</a>
+                    </div>
+                </div>
+            </article>
+        </div>
+    </section>
+    <section class="invoice-section container" aria-labelledby="real-pdf-outputs">
+        <h2 id="real-pdf-outputs">Gerçek PDF Fatura Çıktıları</h2>
+        <p>Sorgera Studio ve Rust/pdfmake motorumuz tarafından XML&#39;den doğrudan üretilen gerçek fatura PDF çıktılarını yakından inceleyin.</p>
+        <div class="invoice-pdf-grid">
+            <article class="invoice-pdf-card">
+                <a class="invoice-pdf-thumb" href="assets/pdf-outputs/germany-zugferd-din5008.png" target="_blank" rel="noopener">
+                    <img src="assets/pdf-outputs/germany-zugferd-din5008.png" alt="Almanya ZUGFeRD 2.5 DIN 5008 PDF Fatura Örneği" loading="lazy">
+                </a>
+                <div class="invoice-pdf-meta">
+                    <h3>ZUGFeRD 2.5 · DIN 5008</h3>
+                    <p>Gömülü factur-x.xml ve EPC GiroCode SEPA QR ile Almanya B2B uyumlu hibrit PDF/A-3B.</p>
+                    <div class="invoice-actions">
+                        <a href="assets/pdf-outputs/germany-zugferd-din5008.png" target="_blank" rel="noopener">Tam Boyut Gör</a>
+                    </div>
+                </div>
+            </article>
+            <article class="invoice-pdf-card">
+                <a class="invoice-pdf-thumb" href="assets/pdf-outputs/uae-pint-ae-rtl.png" target="_blank" rel="noopener">
+                    <img src="assets/pdf-outputs/uae-pint-ae-rtl.png" alt="BAE PINT AE Çift Dilli Arapça RTL PDF Fatura Örneği" loading="lazy">
+                </a>
+                <div class="invoice-pdf-meta">
+                    <h3>UAE PINT AE · Arapça RTL</h3>
+                    <p>BTAE uzantıları ve çift dilli Arapça/İngilizce sağdan sola (RTL) tipografi desteği.</p>
+                    <div class="invoice-actions">
+                        <a href="assets/pdf-outputs/uae-pint-ae-rtl.png" target="_blank" rel="noopener">Tam Boyut Gör</a>
+                    </div>
+                </div>
+            </article>
+            <article class="invoice-pdf-card">
+                <a class="invoice-pdf-thumb" href="assets/pdf-outputs/france-facturx-ctc.png" target="_blank" rel="noopener">
+                    <img src="assets/pdf-outputs/france-facturx-ctc.png" alt="Fransa Factur-X 1.09 FR CTC PDF Fatura Örneği" loading="lazy">
+                </a>
+                <div class="invoice-pdf-meta">
+                    <h3>Factur-X 1.09 · FR CTC</h3>
+                    <p>FNFE V1.4.0.04 EXTENDED-CTC-FR doğrulaması ve SIREN/SIRET uyumlu PDF/A-3B çıktı.</p>
+                    <div class="invoice-actions">
+                        <a href="assets/pdf-outputs/france-facturx-ctc.png" target="_blank" rel="noopener">Tam Boyut Gör</a>
+                    </div>
+                </div>
+            </article>
+            <article class="invoice-pdf-card">
+                <a class="invoice-pdf-thumb" href="assets/pdf-outputs/peppol-bis3-executive.png" target="_blank" rel="noopener">
+                    <img src="assets/pdf-outputs/peppol-bis3-executive.png" alt="Peppol BIS 3.0 ve 3.1 PDF Fatura Örneği" loading="lazy">
+                </a>
+                <div class="invoice-pdf-meta">
+                    <h3>Peppol BIS 3.0 / 3.1</h3>
+                    <p>13 dilde okunabilir fatura görünümü, kalem tabloları ve gömülü destekleyici ekler.</p>
+                    <div class="invoice-actions">
+                        <a href="assets/pdf-outputs/peppol-bis3-executive.png" target="_blank" rel="noopener">Tam Boyut Gör</a>
+                    </div>
+                </div>
+            </article>
+        </div>
+        <div class="invoice-actions" style="margin-top: 18px;">
+            <a href="https://services.sorgera.com/studio" class="invoice-button" target="_blank" rel="noopener">Studio&#39;da Kendi Şablonunu Tasarla</a>
+            <a href="https://services.sorgera.com/field-coverage" class="invoice-button-outline" target="_blank" rel="noopener">%100 Zorunlu Alan Kapsamı Matrisi</a>
+        </div>
+    </section>
+    <section class="invoice-section container" aria-labelledby="on-premise-enterprise">
+        <div class="invoice-enterprise-band">
+            <div>
+                <p class="invoice-kicker">ON-PREMISE ENTERPRISE v1.1.1 · SAP PARTNER OPEN ECOSYSTEM</p>
+                <h2 id="on-premise-enterprise">SAP S/4HANA ve ERP Ağınız İçin Tam Veri Egemenliği</h2>
+                <p>Sorgera On-Premise Enterprise; Rust NAPI-RS motoru (40.9 ZUGFeRD PDF/sn), 176 çevrimdışı kural varlığı, Windows Desktop (Sorgera E-Invoice Studio) ve Linux Distroless Docker konteyneri ile şirket ağınızdan tek bayt fatura verisi çıkarmadan çalışır. Sözleşmeye özel çevrimdışı / air-gapped Ed25519 lisanslama ve 1 haftalık POC değerlendirmesi için bizimle iletişime geçin.</p>
+            </div>
+            <div class="invoice-enterprise-actions">
+                <a href="https://services.sorgera.com/on-premise" class="invoice-button" target="_blank" rel="noopener">On-Premise Demo Talep Et</a>
+                <a href="assets/on-premise/Sorgera-Enterprise-One-Pager.pdf" class="invoice-button-outline-dark" target="_blank" rel="noopener">One-Pager PDF İndir</a>
+                <a href="mailto:info@sorgera.com?subject=Sorgera%20On-Premise%20Enterprise" class="invoice-button-outline-dark">info@sorgera.com</a>
+            </div>
         </div>
     </section>
     <section class="invoice-section container" aria-labelledby="invoice-options">

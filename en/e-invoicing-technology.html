@@ -20,6 +20,7 @@
     <meta property="og:url" content="https://www.sorgera.com/en/e-invoicing-technology.html">
     <meta property="og:locale" content="en_GB">
     <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "name": "How Sorgera’s e-invoicing tools work", "description": "Follow an invoice from XML validation through format conversion, rendering and ERP integration.", "url": "https://www.sorgera.com/en/e-invoicing-technology.html", "inLanguage": "en", "publisher": {"@type": "Organization", "@id": "https://services.sorgera.com/#organization", "name": "Sorgera", "legalName": "Sorgera Yazılım Teknolojileri Anonim Şirketi", "url": "https://www.sorgera.com/"}}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "VideoObject", "name": "Sorgera Services Global E-Invoicing Platform Overview", "description": "Instant e-invoice validation across 11 global standards, Hybrid PDF/A-3B conversion, MCP/REST integration, and stateless cloud execution.", "thumbnailUrl": "https://www.sorgera.com/assets/videos/sorgera-platform-overview-poster.jpg", "contentUrl": "https://www.sorgera.com/assets/videos/sorgera-platform-overview.mp4", "uploadDate": "2026-12-09", "duration": "PT60S"}, {"@type": "VideoObject", "name": "Sorgera On-Premise Enterprise v1.1.1", "description": "Deploy Rust-powered PDF/A-3B conversion at 40.9 ZUGFeRD PDF/s and 176 offline validation rules inside your private network via Docker or Windows Desktop.", "thumbnailUrl": "https://www.sorgera.com/assets/videos/sorgera-on-premise-overview-poster.jpg", "contentUrl": "https://www.sorgera.com/assets/videos/sorgera-on-premise-overview.mp4", "uploadDate": "2026-12-09", "duration": "PT60S"}]}</script>
 
     <!-- Google font -->
     <link href="https://fonts.googleapis.com/css?family=Montserrat:400,700%7CVarela+Round" rel="stylesheet">
@@ -177,10 +178,66 @@
             <p class="invoice-lead">Follow an invoice from XML validation through format conversion, rendering and ERP integration.</p>
             <div class="invoice-actions">
                 <a href="https://services.sorgera.com/docs" class="invoice-button">API documentation</a>
+                <a href="https://services.sorgera.com/on-premise" class="invoice-button-outline" target="_blank" rel="noopener">On-Premise Enterprise</a>
+                <a href="../assets/on-premise/Sorgera-Enterprise-One-Pager.pdf" class="invoice-button-outline" target="_blank" rel="noopener">Enterprise One-Pager PDF</a>
                 <a href="https://services.sorgera.com/docs/agents">Agent and MCP guide</a>
                 <a href="https://services.sorgera.com/field-coverage">Supported invoice fields</a>
                 <a href="https://services.sorgera.com/pricing">Credit pricing</a>
                 <a href="e-invoicing-data-protection.html">Privacy and data protection</a>
+            </div>
+        </div>
+    </section>
+    <section class="invoice-section container" aria-labelledby="architecture-videos">
+        <h2 id="architecture-videos">Cloud API, MCP &amp; On-Premise Enterprise Architecture</h2>
+        <p>Explore both the stateless Sorgera Services cloud API and our air-gapped On-Premise Enterprise v1.1.1 engine running inside your SAP and ERP network.</p>
+        <div class="invoice-video-grid-2">
+            <article class="invoice-video-card">
+                <video class="invoice-video-player" controls playsinline preload="metadata" poster="../assets/videos/sorgera-platform-overview-poster.jpg">
+                    <source src="../assets/videos/sorgera-platform-overview.mp4" type="video/mp4">
+                </video>
+                <div class="invoice-video-body">
+                    <div class="invoice-video-meta">
+                        <span class="invoice-video-tag">CLOUD API &amp; MCP</span>
+                        <span class="invoice-video-duration">60s</span>
+                    </div>
+                    <h3>Sorgera Services Overview</h3>
+                    <p>REST API, Streamable HTTP MCP, instant validation across 11 standards, Hybrid PDF/A-3B output, and zero invoice data retention.</p>
+                    <div class="invoice-video-links">
+                        <a href="https://services.sorgera.com/docs" target="_blank" rel="noopener">API Documentation</a>
+                        <a href="https://services.sorgera.com/field-coverage" target="_blank" rel="noopener">Field Coverage</a>
+                    </div>
+                </div>
+            </article>
+            <article class="invoice-video-card">
+                <video class="invoice-video-player" controls playsinline preload="metadata" poster="../assets/videos/sorgera-on-premise-overview-poster.jpg">
+                    <source src="../assets/videos/sorgera-on-premise-overview.mp4" type="video/mp4">
+                </video>
+                <div class="invoice-video-body">
+                    <div class="invoice-video-meta">
+                        <span class="invoice-video-tag">ON-PREMISE v1.1.1</span>
+                        <span class="invoice-video-duration">60s</span>
+                    </div>
+                    <h3>Private Network Engine</h3>
+                    <p>Rust NAPI-RS rendering at 40.9 ZUGFeRD PDF/s, 176 offline rules, and Distroless Docker / Windows Desktop deployment behind your firewall.</p>
+                    <div class="invoice-video-links">
+                        <a href="https://services.sorgera.com/on-premise" target="_blank" rel="noopener">Request Demo</a>
+                        <a href="../assets/on-premise/Sorgera-Enterprise-One-Pager.pdf" target="_blank" rel="noopener">One-Pager PDF</a>
+                    </div>
+                </div>
+            </article>
+        </div>
+    </section>
+    <section class="invoice-section container" aria-labelledby="tech-on-premise-band">
+        <div class="invoice-enterprise-band">
+            <div>
+                <p class="invoice-kicker">ON-PREMISE ENTERPRISE v1.1.1 · SAP PARTNER OPEN ECOSYSTEM</p>
+                <h2 id="tech-on-premise-band">Complete Data Sovereignty Inside Your SAP &amp; ERP Network</h2>
+                <p>Deploy Sorgera On-Premise Enterprise via shell-less Linux Distroless Docker containers or Windows Desktop (Sorgera E-Invoice Studio). Powered by Rust NAPI-RS (40.9 ZUGFeRD PDF/s) and 176 offline validation rules with zero outbound invoice uploads and contract-tailored offline or air-gapped Ed25519 licensing.</p>
+            </div>
+            <div class="invoice-enterprise-actions">
+                <a href="https://services.sorgera.com/on-premise" class="invoice-button" target="_blank" rel="noopener">Request On-Premise Demo</a>
+                <a href="../assets/on-premise/Sorgera-Enterprise-One-Pager.pdf" class="invoice-button-outline-dark" target="_blank" rel="noopener">Download One-Pager PDF</a>
+                <a href="mailto:info@sorgera.com?subject=Sorgera%20On-Premise%20Enterprise" class="invoice-button-outline-dark">info@sorgera.com</a>
             </div>
         </div>
     </section>

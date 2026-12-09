@@ -20,6 +20,7 @@
     <meta property="og:url" content="https://www.sorgera.com/efatura-germany-zugferd.html">
     <meta property="og:locale" content="tr_TR">
     <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "name": "UBL’den ZUGFeRD 2.5", "description": "Almanya’daki müşterinizin insan tarafından okunabilir ve sistem tarafından işlenebilir tek bir fatura istediği durumda kullanın.", "url": "https://www.sorgera.com/efatura-germany-zugferd.html", "inLanguage": "tr", "publisher": {"@type": "Organization", "@id": "https://services.sorgera.com/#organization", "name": "Sorgera", "legalName": "Sorgera Yazılım Teknolojileri Anonim Şirketi", "url": "https://www.sorgera.com/"}}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "VideoObject", "name": "Sorgera On-Premise Enterprise v1.1.1", "description": "Rust native çekirdek, saniyede 40.9 ZUGFeRD PDF/A-3B çıktısı, 176 çevrimdışı kural ve Docker / Windows masaüstü kurulumu.", "thumbnailUrl": "https://www.sorgera.com/assets/videos/sorgera-on-premise-overview-poster.jpg", "contentUrl": "https://www.sorgera.com/assets/videos/sorgera-on-premise-overview.mp4", "uploadDate": "2026-12-09", "duration": "PT60S"}</script>
     <!-- Google font -->
     <link href="https://fonts.googleapis.com/css?family=Montserrat:400,700%7CVarela+Round" rel="stylesheet">
 
@@ -176,6 +177,8 @@
             <p class="invoice-lead">Almanya’daki müşterinizin insan tarafından okunabilir ve sistem tarafından işlenebilir tek bir fatura istediği durumda kullanın.</p>
             <div class="invoice-actions">
                 <a href="https://services.sorgera.com/germany/ubl-to-zugferd" class="invoice-button">Aracı aç</a>
+                <a href="https://services.sorgera.com/studio" class="invoice-button-outline" target="_blank" rel="noopener">Sorgera Studio</a>
+                <a href="assets/on-premise/Sorgera-Enterprise-One-Pager.pdf" class="invoice-button-outline" target="_blank" rel="noopener">Enterprise One-Pager PDF</a>
                 <a href="efatura-ornekleri.html#zugferd">Örnek dosyaları incele</a>
                 <a href="https://services.sorgera.com/germany/test-ubl-to-zugferd">Deneme dönüşümü yap</a>
             </div>
@@ -193,6 +196,41 @@
             </section>
         </div>
     </div>
+    <section class="invoice-section container" aria-labelledby="zugferd-preview">
+        <h2 id="zugferd-preview">On-Premise Motor Tanıtımı &amp; DIN 5008 ZUGFeRD Çıktısı</h2>
+        <p>Rust NAPI-RS çekirdeği ile saniyede 40.9 ZUGFeRD PDF/A-3B üretin; gömülü factur-x.xml ve EPC GiroCode SEPA ödeme QR kodlu çıktıyı inceleyin.</p>
+        <div class="invoice-feature-split">
+            <article class="invoice-video-card">
+                <video class="invoice-video-player" controls playsinline preload="metadata" poster="assets/videos/sorgera-on-premise-overview-poster.jpg">
+                    <source src="assets/videos/sorgera-on-premise-overview.mp4" type="video/mp4">
+                </video>
+                <div class="invoice-video-body">
+                    <div class="invoice-video-meta">
+                        <span class="invoice-video-tag">ON-PREMISE v1.1.1</span>
+                        <span class="invoice-video-duration">60 sn</span>
+                    </div>
+                    <h3>Rust ZUGFeRD 2.5 &amp; Şirket İçi Dağıtım</h3>
+                    <p>SAP/ERP ağınızda 40.9 PDF/sn performans, 176 çevrimdışı kural ve Distroless Docker / Windows Desktop ile sıfır veri çıkışı.</p>
+                    <div class="invoice-video-links">
+                        <a href="https://services.sorgera.com/on-premise" target="_blank" rel="noopener">On-Premise Demo</a>
+                        <a href="assets/on-premise/Sorgera-Enterprise-One-Pager.pdf" target="_blank" rel="noopener">One-Pager PDF</a>
+                    </div>
+                </div>
+            </article>
+            <article class="invoice-pdf-card">
+                <a class="invoice-pdf-thumb" href="assets/pdf-outputs/germany-zugferd-din5008.png" target="_blank" rel="noopener">
+                    <img src="assets/pdf-outputs/germany-zugferd-din5008.png" alt="Almanya ZUGFeRD 2.5 DIN 5008 PDF Fatura Örneği" loading="lazy">
+                </a>
+                <div class="invoice-pdf-meta">
+                    <h3>ZUGFeRD 2.5 · DIN 5008</h3>
+                    <p>Gömülü factur-x.xml ve EPC GiroCode SEPA QR kodlu Almanya B2B uyumlu hibrit PDF/A-3B.</p>
+                    <div class="invoice-actions">
+                        <a href="assets/pdf-outputs/germany-zugferd-din5008.png" target="_blank" rel="noopener">Tam Boyut Gör</a>
+                    </div>
+                </div>
+            </article>
+        </div>
+    </section>
     <section class="invoice-section container">
         <h2>Örnek iş akışı</h2>
         <p>UBL dosyasını dönüştürün. PDF’yi gözle kontrol edin, sonra hibrit faturayı Almanya doğrulayıcısında açın.</p>

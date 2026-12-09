@@ -20,6 +20,7 @@
     <meta property="og:url" content="https://www.sorgera.com/efatura-teknoloji.html">
     <meta property="og:locale" content="tr_TR">
     <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "name": "Sorgera e-fatura araçları nasıl çalışır?", "description": "XML doğrulamadan biçim dönüşümü, PDF üretimi ve ERP entegrasyonuna kadar fatura akışını inceleyin.", "url": "https://www.sorgera.com/efatura-teknoloji.html", "inLanguage": "tr", "publisher": {"@type": "Organization", "@id": "https://services.sorgera.com/#organization", "name": "Sorgera", "legalName": "Sorgera Yazılım Teknolojileri Anonim Şirketi", "url": "https://www.sorgera.com/"}}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "VideoObject", "name": "Sorgera Services Uluslararası E-Fatura Platformu Tanıtımı", "description": "Peppol BIS 3.0/3.1, UAE PINT AE, Almanya ZUGFeRD 2.5, Fransa Factur-X 1.09 ve Polonya KSeF FA(3) doğrulama, PDF/A-3B dönüştürme ve On-Premise Enterprise çözümü.", "thumbnailUrl": "https://www.sorgera.com/assets/videos/sorgera-platform-overview-poster.jpg", "contentUrl": "https://www.sorgera.com/assets/videos/sorgera-platform-overview.mp4", "uploadDate": "2026-12-09", "duration": "PT60S"}, {"@type": "VideoObject", "name": "Sorgera On-Premise Enterprise v1.1.1", "description": "Rust native çekirdek, saniyede 40.9 ZUGFeRD PDF/A-3B çıktısı, 176 çevrimdışı kural ve Docker / Windows masaüstü kurulumu.", "thumbnailUrl": "https://www.sorgera.com/assets/videos/sorgera-on-premise-overview-poster.jpg", "contentUrl": "https://www.sorgera.com/assets/videos/sorgera-on-premise-overview.mp4", "uploadDate": "2026-12-09", "duration": "PT60S"}]}</script>
     <!-- Google font -->
     <link href="https://fonts.googleapis.com/css?family=Montserrat:400,700%7CVarela+Round" rel="stylesheet">
 
@@ -176,10 +177,66 @@
             <p class="invoice-lead">XML doğrulamadan biçim dönüşümü, PDF üretimi ve ERP entegrasyonuna kadar fatura akışını inceleyin.</p>
             <div class="invoice-actions">
                 <a href="https://services.sorgera.com/docs" class="invoice-button">API dokümantasyonu</a>
+                <a href="https://services.sorgera.com/on-premise" class="invoice-button-outline" target="_blank" rel="noopener">On-Premise Enterprise</a>
+                <a href="assets/on-premise/Sorgera-Enterprise-One-Pager.pdf" class="invoice-button-outline" target="_blank" rel="noopener">Enterprise One-Pager PDF</a>
                 <a href="https://services.sorgera.com/docs/agents">Ajan ve MCP rehberi</a>
                 <a href="https://services.sorgera.com/field-coverage">Desteklenen fatura alanları</a>
                 <a href="https://services.sorgera.com/pricing">Kredi ücretleri</a>
                 <a href="efatura-veri-koruma.html">Gizlilik ve veri koruma</a>
+            </div>
+        </div>
+    </section>
+    <section class="invoice-section container" aria-labelledby="architecture-videos">
+        <h2 id="architecture-videos">Bulut API, MCP ve On-Premise Enterprise Mimarisi</h2>
+        <p>Sorgera Services bulut platformunu ve kurumsal ağınızda tamamen çevrimdışı çalışan On-Premise Enterprise v1.1.1 motorunu teknik tanıtım videolarıyla inceleyin.</p>
+        <div class="invoice-video-grid-2">
+            <article class="invoice-video-card">
+                <video class="invoice-video-player" controls playsinline preload="metadata" poster="assets/videos/sorgera-platform-overview-poster.jpg">
+                    <source src="assets/videos/sorgera-platform-overview.mp4" type="video/mp4">
+                </video>
+                <div class="invoice-video-body">
+                    <div class="invoice-video-meta">
+                        <span class="invoice-video-tag">BULUT API &amp; MCP</span>
+                        <span class="invoice-video-duration">60 sn</span>
+                    </div>
+                    <h3>Sorgera Services Genel Bakış</h3>
+                    <p>REST API, Streamable HTTP MCP, 11 standartta anlık doğrulama, PDF/A-3B üretimi ve sıfır veri saklama mimarisi.</p>
+                    <div class="invoice-video-links">
+                        <a href="https://services.sorgera.com/docs" target="_blank" rel="noopener">API Dokümantasyonu</a>
+                        <a href="https://services.sorgera.com/field-coverage" target="_blank" rel="noopener">Alan Kapsamı</a>
+                    </div>
+                </div>
+            </article>
+            <article class="invoice-video-card">
+                <video class="invoice-video-player" controls playsinline preload="metadata" poster="assets/videos/sorgera-on-premise-overview-poster.jpg">
+                    <source src="assets/videos/sorgera-on-premise-overview.mp4" type="video/mp4">
+                </video>
+                <div class="invoice-video-body">
+                    <div class="invoice-video-meta">
+                        <span class="invoice-video-tag">ON-PREMISE v1.1.1</span>
+                        <span class="invoice-video-duration">60 sn</span>
+                    </div>
+                    <h3>Kurumsal Şirket İçi Motor</h3>
+                    <p>Rust NAPI-RS çekirdeği ile saniyede 40.9 ZUGFeRD PDF/A-3B üretimi, 176 çevrimdışı kural ve Distroless Docker / Windows Desktop dağıtımı.</p>
+                    <div class="invoice-video-links">
+                        <a href="https://services.sorgera.com/on-premise" target="_blank" rel="noopener">On-Premise Demo</a>
+                        <a href="assets/on-premise/Sorgera-Enterprise-One-Pager.pdf" target="_blank" rel="noopener">One-Pager PDF</a>
+                    </div>
+                </div>
+            </article>
+        </div>
+    </section>
+    <section class="invoice-section container" aria-labelledby="tech-on-premise-band">
+        <div class="invoice-enterprise-band">
+            <div>
+                <p class="invoice-kicker">ON-PREMISE ENTERPRISE v1.1.1 · SAP PARTNER OPEN ECOSYSTEM</p>
+                <h2 id="tech-on-premise-band">SAP S/4HANA ve ERP Ağınız İçin Tam Veri Egemenliği</h2>
+                <p>Sorgera On-Premise Enterprise; Rust NAPI-RS motoru (40.9 ZUGFeRD PDF/sn), 176 çevrimdışı kural varlığı, Windows Desktop (Sorgera E-Invoice Studio) ve Linux Distroless Docker konteyneri ile şirket ağınızdan tek bayt fatura verisi çıkarmadan çalışır. Sözleşmeye özel çevrimdışı / air-gapped Ed25519 lisanslama ve 1 haftalık POC değerlendirmesi için bizimle iletişime geçin.</p>
+            </div>
+            <div class="invoice-enterprise-actions">
+                <a href="https://services.sorgera.com/on-premise" class="invoice-button" target="_blank" rel="noopener">On-Premise Demo Talep Et</a>
+                <a href="assets/on-premise/Sorgera-Enterprise-One-Pager.pdf" class="invoice-button-outline-dark" target="_blank" rel="noopener">One-Pager PDF İndir</a>
+                <a href="mailto:info@sorgera.com?subject=Sorgera%20On-Premise%20Enterprise" class="invoice-button-outline-dark">info@sorgera.com</a>
             </div>
         </div>
     </section>

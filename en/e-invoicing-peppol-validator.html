@@ -20,6 +20,7 @@
     <meta property="og:url" content="https://www.sorgera.com/en/e-invoicing-peppol-validator.html">
     <meta property="og:locale" content="en_GB">
     <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "name": "Peppol XML Validator", "description": "Check a Peppol invoice exported by your ERP before passing it to a customer or access point.", "url": "https://www.sorgera.com/en/e-invoicing-peppol-validator.html", "inLanguage": "en", "publisher": {"@type": "Organization", "@id": "https://services.sorgera.com/#organization", "name": "Sorgera", "legalName": "Sorgera Yazılım Teknolojileri Anonim Şirketi", "url": "https://www.sorgera.com/"}}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "VideoObject", "name": "Sorgera Services Global E-Invoicing Platform Overview", "description": "Instant e-invoice validation across 11 global standards including Peppol BIS 3.0/3.1, UAE PINT AE, Germany ZUGFeRD 2.5, France Factur-X 1.09, and Poland KSeF FA(3).", "thumbnailUrl": "https://www.sorgera.com/assets/videos/sorgera-platform-overview-poster.jpg", "contentUrl": "https://www.sorgera.com/assets/videos/sorgera-platform-overview.mp4", "uploadDate": "2026-12-09", "duration": "PT60S"}</script>
 
     <!-- Google font -->
     <link href="https://fonts.googleapis.com/css?family=Montserrat:400,700%7CVarela+Round" rel="stylesheet">
@@ -177,6 +178,7 @@
             <p class="invoice-lead">Check a Peppol invoice exported by your ERP before passing it to a customer or access point.</p>
             <div class="invoice-actions">
                 <a href="https://services.sorgera.com/peppol/xml-validator" class="invoice-button">Open the tool</a>
+                <a href="https://services.sorgera.com/field-coverage" class="invoice-button-outline" target="_blank" rel="noopener">Field Coverage</a>
                 <a href="e-invoice-examples.html#peppol">Browse sample files</a>
             </div>
         </div>
@@ -193,6 +195,41 @@
             </section>
         </div>
     </div>
+    <section class="invoice-section container" aria-labelledby="peppol-validator-preview">
+        <h2 id="peppol-validator-preview">Platform Overview &amp; Verified Peppol PDF Output</h2>
+        <p>See the live XSD and Schematron validation workflow and inspect a readable Peppol BIS 3.0/3.1 invoice output rendered directly from verified XML.</p>
+        <div class="invoice-feature-split">
+            <article class="invoice-video-card">
+                <video class="invoice-video-player" controls playsinline preload="metadata" poster="../assets/videos/sorgera-platform-overview-poster.jpg">
+                    <source src="../assets/videos/sorgera-platform-overview.mp4" type="video/mp4">
+                </video>
+                <div class="invoice-video-body">
+                    <div class="invoice-video-meta">
+                        <span class="invoice-video-tag">PLATFORM</span>
+                        <span class="invoice-video-duration">60s</span>
+                    </div>
+                    <h3>Instant Peppol BIS 3.0 / 3.1 Validation</h3>
+                    <p>Line-mapped XML and XPath diagnostics, 100% mandatory field coverage, and stateless cloud execution before access point delivery.</p>
+                    <div class="invoice-video-links">
+                        <a href="https://services.sorgera.com/peppol/xml-validator" target="_blank" rel="noopener">Open Validator</a>
+                        <a href="https://services.sorgera.com/field-coverage" target="_blank" rel="noopener">Field Coverage</a>
+                    </div>
+                </div>
+            </article>
+            <article class="invoice-pdf-card">
+                <a class="invoice-pdf-thumb" href="../assets/pdf-outputs/peppol-bis3-executive.png" target="_blank" rel="noopener">
+                    <img src="../assets/pdf-outputs/peppol-bis3-executive.png" alt="Peppol BIS 3.0 and 3.1 PDF Invoice Sample" loading="lazy">
+                </a>
+                <div class="invoice-pdf-meta">
+                    <h3>Peppol BIS 3.0 / 3.1</h3>
+                    <p>Human-readable invoice PDFs in 13 languages preserving all binary UBL attachments.</p>
+                    <div class="invoice-actions">
+                        <a href="../assets/pdf-outputs/peppol-bis3-executive.png" target="_blank" rel="noopener">View Full Size</a>
+                    </div>
+                </div>
+            </article>
+        </div>
+    </section>
     <section class="invoice-section container">
         <h2>Try a workflow</h2>
         <p>Start with the sample invoice with several VAT rates. Then run the intentionally incorrect total example and look for BR-CO-10 in the report.</p>
