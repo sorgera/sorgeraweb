@@ -1,0 +1,155 @@
+WEBVTT
+
+1
+00:00:00.240 --> 00:00:02.760
+Here's the XML your system creates.
+
+2
+00:00:02.870 --> 00:00:05.720
+And here's the invoice your customer sees.
+
+3
+00:00:05.920 --> 00:00:08.920
+In Sorgera Studio, you can move your logo,
+
+4
+00:00:09.000 --> 00:00:10.760
+choose a color for the header,
+
+5
+00:00:10.800 --> 00:00:13.140
+and rearrange the columns right on the page.
+
+6
+00:00:13.460 --> 00:00:16.380
+You no longer need a separate XSLT template
+
+7
+00:00:16.400 --> 00:00:18.520
+or an Adobe form for every country.
+
+8
+00:00:18.630 --> 00:00:20.440
+Use one design across Peppol,
+
+9
+00:00:20.450 --> 00:00:22.550
+PINT for the United Arab Emirates,
+
+10
+00:00:22.580 --> 00:00:24.180
+Factur-X for France,
+
+11
+00:00:24.210 --> 00:00:25.810
+ZUGFeRD for Germany,
+
+12
+00:00:25.840 --> 00:00:27.650
+and KSeF for Poland.
+
+13
+00:00:28.050 --> 00:00:29.970
+Choose from more than ten languages.
+
+14
+00:00:30.040 --> 00:00:33.390
+Here, Arabic and English appear together
+on the same invoice.
+
+15
+00:00:33.720 --> 00:00:35.780
+With Factur-X and ZUGFeRD,
+
+16
+00:00:35.800 --> 00:00:38.740
+the PDF includes the CII XML.
+
+17
+00:00:38.890 --> 00:00:40.830
+One file, ready to send.
+
+18
+00:00:41.150 --> 00:00:44.210
+These sample PDFs passed veraPDF checks,
+
+19
+00:00:44.260 --> 00:00:47.140
+and KoSIT validated the embedded XML.
+
+20
+00:00:47.550 --> 00:00:50.020
+Design invoices for your own company.
+
+21
+00:00:50.200 --> 00:00:52.210
+If you work with several clients,
+
+22
+00:00:52.230 --> 00:00:54.080
+save a separate template for each one,
+
+23
+00:00:54.160 --> 00:00:56.800
+with their own logo, colors, and layout.
+
+24
+00:00:57.210 --> 00:00:58.770
+Use Sorgera on the web,
+
+25
+00:00:58.790 --> 00:01:01.490
+or make it part of your existing
+e-invoicing solution
+
+26
+00:01:01.510 --> 00:01:04.850
+through the API or an on-premise installation.
+
+27
+00:01:05.030 --> 00:01:07.110
+Connect your ERP through the API.
+
+28
+00:01:07.230 --> 00:01:09.450
+Or download your Studio template
+
+29
+00:01:09.480 --> 00:01:12.320
+and use it locally with Sorgera On-Premise.
+
+30
+00:01:12.620 --> 00:01:14.040
+Back in the web editor,
+
+31
+00:01:14.060 --> 00:01:17.030
+sign in and save your design as a template.
+
+32
+00:01:17.470 --> 00:01:19.580
+Then open PDF Converter.
+
+33
+00:01:19.610 --> 00:01:21.080
+Click Change Template,
+
+34
+00:01:21.120 --> 00:01:23.270
+and pick your design under Your Templates.
+
+35
+00:01:23.860 --> 00:01:26.940
+Upload your XML and download the finished PDF.
+
+36
+00:01:27.390 --> 00:01:29.960
+Try a sample in Sorgera Studio.
+
+37
+00:01:31.180 --> 00:01:32.490
+Ready to convert?
+
+38
+00:01:32.580 --> 00:01:36.290
+Open the Universal XML to PDF Converter.

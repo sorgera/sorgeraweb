@@ -1,497 +1,546 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<Invoice xmlns="urn:oasis:names:specification:ubl:schema:xsd:Invoice-2"
-         xmlns:cac="urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2"
-         xmlns:cbc="urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2">
-    <cbc:CustomizationID>urn:cen.eu:en16931:2017#compliant#urn:fdc:peppol.eu:2017:poacc:billing:3.0</cbc:CustomizationID>
-    <cbc:ProfileID>urn:fdc:peppol.eu:2017:poacc:billing:01:1.0</cbc:ProfileID>
-    <cbc:ID>DE-EXT-2026-001</cbc:ID>
-    <cbc:IssueDate>2026-11-20</cbc:IssueDate>
-    <cbc:DueDate>2026-12-20</cbc:DueDate>
-    <cbc:InvoiceTypeCode>380</cbc:InvoiceTypeCode>
-    <cbc:Note>Complex 5-tax-category German B2B invoice adapted from UAE PINT extensive sample</cbc:Note>
-    <cbc:Note>#REG#Handelsregister Amtsgericht München HRB 123456</cbc:Note>
-    <cbc:TaxPointDate>2026-11-19</cbc:TaxPointDate>
-    <cbc:DocumentCurrencyCode>EUR</cbc:DocumentCurrencyCode>
-    <cbc:AccountingCost>4025:123:4343</cbc:AccountingCost>
-    <cbc:BuyerReference>991-12345-67</cbc:BuyerReference>
-    <cac:InvoicePeriod>
-        <cbc:StartDate>2026-11-01</cbc:StartDate>
-        <cbc:EndDate>2026-11-30</cbc:EndDate>
-    </cac:InvoicePeriod>
-    <cac:OrderReference>
-        <cbc:ID>PO-2026-001</cbc:ID>
-        <cbc:SalesOrderID>SO-2026-001</cbc:SalesOrderID>
-    </cac:OrderReference>
-    <cac:BillingReference>
-        <cac:InvoiceDocumentReference>
-            <cbc:ID>INV-2025-1001</cbc:ID>
-            <cbc:IssueDate>2025-12-15</cbc:IssueDate>
-        </cac:InvoiceDocumentReference>
-    </cac:BillingReference>
-    <cac:DespatchDocumentReference>
-        <cbc:ID>DAR-2026-01</cbc:ID>
-    </cac:DespatchDocumentReference>
-    <cac:ReceiptDocumentReference>
-        <cbc:ID>RAR-2026-01</cbc:ID>
-    </cac:ReceiptDocumentReference>
-    <cac:OriginatorDocumentReference>
-        <cbc:ID>LOT-2026-01</cbc:ID>
-    </cac:OriginatorDocumentReference>
-    <cac:ContractDocumentReference>
-        <cbc:ID>CTR-2026-01</cbc:ID>
-    </cac:ContractDocumentReference>
-    <cac:AdditionalDocumentReference>
-        <cbc:ID schemeID="ABT">OBJ-DE-991</cbc:ID>
-        <cbc:DocumentTypeCode>130</cbc:DocumentTypeCode>
-    </cac:AdditionalDocumentReference>
-    <cac:AdditionalDocumentReference>
-        <cbc:ID>DR-INV-001</cbc:ID>
-        <cbc:DocumentDescription>Invoice Terms Link</cbc:DocumentDescription>
-        <cac:Attachment>
-            <cac:ExternalReference>
-                <cbc:URI>https://example.de/terms.pdf</cbc:URI>
-            </cac:ExternalReference>
-        </cac:Attachment>
-    </cac:AdditionalDocumentReference>
-    <cac:AdditionalDocumentReference>
-        <cbc:ID>DR-INV-02</cbc:ID>
-        <cbc:DocumentDescription>Embedded Specification PDF</cbc:DocumentDescription>
-        <cac:Attachment>
-            <cbc:EmbeddedDocumentBinaryObject mimeCode="application/pdf" filename="Sample_spec.pdf">JVBERi0xLjQKMSAwIG9iago8PCAvVHlwZSAvQ2F0YWxvZyAvUGFnZXMgMiAwIFIgPj4KZW5kb2JqCjIgMCBvYmoKPDwgL1R5cGUgL1BhZ2VzIC9LaWRzIFszIDAgUl0gL0NvdW50IDEgPj4KZW5kb2JqCjMgMCBvYmoKPDwgL1R5cGUgL1BhZ2UgL1BhcmVudCAyIDAgUiAvTWVkaWFCb3ggWzAgMCA1OTUgODQyXSA+PgplbmRvYmoKdHJhaWxlcgo8PCAvUm9vdCAxIDAgUiA+PgolJUVPRgo=</cbc:EmbeddedDocumentBinaryObject>
-        </cac:Attachment>
-    </cac:AdditionalDocumentReference>
-    <cac:ProjectReference>
-        <cbc:ID>PRJ-2026-01</cbc:ID>
-    </cac:ProjectReference>
-    <cac:AccountingSupplierParty>
-        <cac:Party>
-            <cbc:EndpointID schemeID="0204">9930:de123456789</cbc:EndpointID>
-            <cac:PartyIdentification>
-                <cbc:ID schemeID="0088">4000000000001</cbc:ID>
-            </cac:PartyIdentification>
-            <cac:PartyName>
-                <cbc:Name>München Tech Trade GmbH</cbc:Name>
-            </cac:PartyName>
-            <cac:PostalAddress>
-                <cbc:StreetName>Maximilianstraße 10</cbc:StreetName>
-                <cbc:AdditionalStreetName>Gebäude B</cbc:AdditionalStreetName>
-                <cbc:CityName>München</cbc:CityName>
-                <cbc:PostalZone>80539</cbc:PostalZone>
-                <cbc:CountrySubentity>Bayern</cbc:CountrySubentity>
-                <cac:AddressLine>
-                    <cbc:Line>Eingang Nord</cbc:Line>
-                </cac:AddressLine>
-                <cac:Country>
-                    <cbc:IdentificationCode>DE</cbc:IdentificationCode>
-                </cac:Country>
-            </cac:PostalAddress>
-            <cac:PartyTaxScheme>
-                <cbc:CompanyID>DE123456789</cbc:CompanyID>
-                <cac:TaxScheme>
-                    <cbc:ID>VAT</cbc:ID>
-                </cac:TaxScheme>
-            </cac:PartyTaxScheme>
-            <cac:PartyTaxScheme>
-                <cbc:CompanyID>143/123/12345</cbc:CompanyID>
-                <cac:TaxScheme>
-                    <cbc:ID>FC</cbc:ID>
-                </cac:TaxScheme>
-            </cac:PartyTaxScheme>
-            <cac:PartyLegalEntity>
-                <cbc:RegistrationName>München Tech GmbH</cbc:RegistrationName>
-                <cbc:CompanyID>HRB123456</cbc:CompanyID>
-                <cbc:CompanyLegalForm>GmbH</cbc:CompanyLegalForm>
-            </cac:PartyLegalEntity>
-            <cac:Contact>
-                <cbc:Name>Max Mustermann</cbc:Name>
-                <cbc:Telephone>+49 89 1234567</cbc:Telephone>
-                <cbc:ElectronicMail>billing@muenchen-tech.de</cbc:ElectronicMail>
-            </cac:Contact>
-        </cac:Party>
-    </cac:AccountingSupplierParty>
-    <cac:AccountingCustomerParty>
-        <cac:Party>
-            <cbc:EndpointID schemeID="0204">991-12345-67</cbc:EndpointID>
-            <cac:PartyIdentification>
-                <cbc:ID schemeID="0088">4000000000002</cbc:ID>
-            </cac:PartyIdentification>
-            <cac:PartyName>
-                <cbc:Name>Berlin Handel AG</cbc:Name>
-            </cac:PartyName>
-            <cac:PostalAddress>
-                <cbc:StreetName>Friedrichstraße 100</cbc:StreetName>
-                <cbc:AdditionalStreetName>4. OG</cbc:AdditionalStreetName>
-                <cbc:CityName>Berlin</cbc:CityName>
-                <cbc:PostalZone>10117</cbc:PostalZone>
-                <cbc:CountrySubentity>Berlin</cbc:CountrySubentity>
-                <cac:AddressLine>
-                    <cbc:Line>Postfach 12</cbc:Line>
-                </cac:AddressLine>
-                <cac:Country>
-                    <cbc:IdentificationCode>DE</cbc:IdentificationCode>
-                </cac:Country>
-            </cac:PostalAddress>
-            <cac:PartyTaxScheme>
-                <cbc:CompanyID>DE987654321</cbc:CompanyID>
-                <cac:TaxScheme>
-                    <cbc:ID>VAT</cbc:ID>
-                </cac:TaxScheme>
-            </cac:PartyTaxScheme>
-            <cac:PartyLegalEntity>
-                <cbc:RegistrationName>Berlin Handel Aktiengesellschaft</cbc:RegistrationName>
-                <cbc:CompanyID>HRB98765</cbc:CompanyID>
-            </cac:PartyLegalEntity>
-            <cac:Contact>
-                <cbc:Name>Erika Musterfrau</cbc:Name>
-                <cbc:Telephone>+49 30 9876543</cbc:Telephone>
-                <cbc:ElectronicMail>ap@berlin-handel.de</cbc:ElectronicMail>
-            </cac:Contact>
-        </cac:Party>
-    </cac:AccountingCustomerParty>
-    <cac:PayeeParty>
-        <cac:PartyIdentification>
-            <cbc:ID schemeID="0088">4000000000003</cbc:ID>
-        </cac:PartyIdentification>
-        <cac:PartyName>
-            <cbc:Name>München Factoring GmbH</cbc:Name>
-        </cac:PartyName>
-        <cac:PartyLegalEntity>
-            <cbc:CompanyID>HRB55555</cbc:CompanyID>
-        </cac:PartyLegalEntity>
-    </cac:PayeeParty>
-    <cac:TaxRepresentativeParty>
-        <cac:PartyName>
-            <cbc:Name>Steuerberatung Süd GmbH</cbc:Name>
-        </cac:PartyName>
-        <cac:PostalAddress>
-            <cbc:StreetName>Sonnenstraße 5</cbc:StreetName>
-            <cbc:CityName>München</cbc:CityName>
-            <cbc:PostalZone>80331</cbc:PostalZone>
-            <cbc:CountrySubentity>Bayern</cbc:CountrySubentity>
-            <cac:Country>
-                <cbc:IdentificationCode>DE</cbc:IdentificationCode>
-            </cac:Country>
-        </cac:PostalAddress>
-        <cac:PartyTaxScheme>
-            <cbc:CompanyID>DE222333444</cbc:CompanyID>
-            <cac:TaxScheme>
-                <cbc:ID>VAT</cbc:ID>
-            </cac:TaxScheme>
-        </cac:PartyTaxScheme>
-    </cac:TaxRepresentativeParty>
-    <cac:Delivery>
-        <cbc:ActualDeliveryDate>2026-11-18</cbc:ActualDeliveryDate>
-        <cac:DeliveryLocation>
-            <cbc:ID schemeID="0088">4000000000009</cbc:ID>
-            <cac:Address>
-                <cbc:StreetName>Lagerstraße 20</cbc:StreetName>
-                <cbc:AdditionalStreetName>Tor 3</cbc:AdditionalStreetName>
-                <cbc:CityName>Hamburg</cbc:CityName>
-                <cbc:PostalZone>20457</cbc:PostalZone>
-                <cbc:CountrySubentity>Hamburg</cbc:CountrySubentity>
-                <cac:AddressLine>
-                    <cbc:Line>Rampe 4</cbc:Line>
-                </cac:AddressLine>
-                <cac:Country>
-                    <cbc:IdentificationCode>DE</cbc:IdentificationCode>
-                </cac:Country>
-            </cac:Address>
-        </cac:DeliveryLocation>
-        <cac:DeliveryParty>
-            <cac:PartyName>
-                <cbc:Name>Hamburg Logistik GmbH</cbc:Name>
-            </cac:PartyName>
-        </cac:DeliveryParty>
-    </cac:Delivery>
-    <cac:PaymentMeans>
-        <cbc:PaymentMeansCode name="SEPA credit transfer">58</cbc:PaymentMeansCode>
-        <cbc:PaymentID>DE-EXT-2026-001</cbc:PaymentID>
-        <cac:PayeeFinancialAccount>
-            <cbc:ID>DE89370400440532013000</cbc:ID>
-            <cbc:Name>München Factoring GmbH</cbc:Name>
-            <cac:FinancialInstitutionBranch>
-                <cbc:ID>COBADEFFXXX</cbc:ID>
-            </cac:FinancialInstitutionBranch>
-        </cac:PayeeFinancialAccount>
-    </cac:PaymentMeans>
-    <cac:PaymentTerms>
-        <cbc:Note>#SKONTO#TAGE=14#PROZENT=2.00#</cbc:Note>
-    </cac:PaymentTerms>
-    <cac:AllowanceCharge>
-        <cbc:ChargeIndicator>false</cbc:ChargeIndicator>
-        <cbc:AllowanceChargeReasonCode>95</cbc:AllowanceChargeReasonCode>
-        <cbc:AllowanceChargeReason>Volume Discount</cbc:AllowanceChargeReason>
-        <cbc:MultiplierFactorNumeric>10</cbc:MultiplierFactorNumeric>
-        <cbc:Amount currencyID="EUR">500.00</cbc:Amount>
-        <cbc:BaseAmount currencyID="EUR">5000.00</cbc:BaseAmount>
-        <cac:TaxCategory>
-            <cbc:ID>S</cbc:ID>
-            <cbc:Percent>19</cbc:Percent>
-            <cac:TaxScheme>
-                <cbc:ID>VAT</cbc:ID>
-            </cac:TaxScheme>
-        </cac:TaxCategory>
-    </cac:AllowanceCharge>
-    <cac:AllowanceCharge>
-        <cbc:ChargeIndicator>true</cbc:ChargeIndicator>
-        <cbc:AllowanceChargeReasonCode>FC</cbc:AllowanceChargeReasonCode>
-        <cbc:AllowanceChargeReason>Freight Charge</cbc:AllowanceChargeReason>
-        <cbc:Amount currencyID="EUR">100.00</cbc:Amount>
-        <cac:TaxCategory>
-            <cbc:ID>S</cbc:ID>
-            <cbc:Percent>19</cbc:Percent>
-            <cac:TaxScheme>
-                <cbc:ID>VAT</cbc:ID>
-            </cac:TaxScheme>
-        </cac:TaxCategory>
-    </cac:AllowanceCharge>
-    <cac:TaxTotal>
-        <cbc:TaxAmount currencyID="EUR">874.00</cbc:TaxAmount>
-        <cac:TaxSubtotal>
-            <cbc:TaxableAmount currencyID="EUR">4600.00</cbc:TaxableAmount>
-            <cbc:TaxAmount currencyID="EUR">874.00</cbc:TaxAmount>
-            <cac:TaxCategory>
-                <cbc:ID>S</cbc:ID>
-                <cbc:Percent>19</cbc:Percent>
-                <cac:TaxScheme>
-                    <cbc:ID>VAT</cbc:ID>
-                </cac:TaxScheme>
-            </cac:TaxCategory>
-        </cac:TaxSubtotal>
-        <cac:TaxSubtotal>
-            <cbc:TaxableAmount currencyID="EUR">3900.00</cbc:TaxableAmount>
-            <cbc:TaxAmount currencyID="EUR">0.00</cbc:TaxAmount>
-            <cac:TaxCategory>
-                <cbc:ID>E</cbc:ID>
-                <cbc:Percent>0</cbc:Percent>
-                <cbc:TaxExemptionReasonCode>VATEX-EU-132-1G</cbc:TaxExemptionReasonCode>
-                <cbc:TaxExemptionReason>Exempt pursuant to § 4 UStG</cbc:TaxExemptionReason>
-                <cac:TaxScheme>
-                    <cbc:ID>VAT</cbc:ID>
-                </cac:TaxScheme>
-            </cac:TaxCategory>
-        </cac:TaxSubtotal>
-        <cac:TaxSubtotal>
-            <cbc:TaxableAmount currencyID="EUR">4400.00</cbc:TaxableAmount>
-            <cbc:TaxAmount currencyID="EUR">0.00</cbc:TaxAmount>
-            <cac:TaxCategory>
-                <cbc:ID>K</cbc:ID>
-                <cbc:Percent>0</cbc:Percent>
-                <cbc:TaxExemptionReasonCode>VATEX-EU-IC</cbc:TaxExemptionReasonCode>
-                <cbc:TaxExemptionReason>Intra-community supply (§ 4 Nr. 1b UStG)</cbc:TaxExemptionReason>
-                <cac:TaxScheme>
-                    <cbc:ID>VAT</cbc:ID>
-                </cac:TaxScheme>
-            </cac:TaxCategory>
-        </cac:TaxSubtotal>
-        <cac:TaxSubtotal>
-            <cbc:TaxableAmount currencyID="EUR">3000.00</cbc:TaxableAmount>
-            <cbc:TaxAmount currencyID="EUR">0.00</cbc:TaxAmount>
-            <cac:TaxCategory>
-                <cbc:ID>AE</cbc:ID>
-                <cbc:Percent>0</cbc:Percent>
-                <cbc:TaxExemptionReasonCode>VATEX-EU-AE</cbc:TaxExemptionReasonCode>
-                <cbc:TaxExemptionReason>Reverse charge (§ 13b UStG)</cbc:TaxExemptionReason>
-                <cac:TaxScheme>
-                    <cbc:ID>VAT</cbc:ID>
-                </cac:TaxScheme>
-            </cac:TaxCategory>
-        </cac:TaxSubtotal>
-        <cac:TaxSubtotal>
-            <cbc:TaxableAmount currencyID="EUR">4585.60</cbc:TaxableAmount>
-            <cbc:TaxAmount currencyID="EUR">0.00</cbc:TaxAmount>
-            <cac:TaxCategory>
-                <cbc:ID>Z</cbc:ID>
-                <cbc:Percent>0</cbc:Percent>
-                <cac:TaxScheme>
-                    <cbc:ID>VAT</cbc:ID>
-                </cac:TaxScheme>
-            </cac:TaxCategory>
-        </cac:TaxSubtotal>
-    </cac:TaxTotal>
-    <cac:LegalMonetaryTotal>
-        <cbc:LineExtensionAmount currencyID="EUR">20885.60</cbc:LineExtensionAmount>
-        <cbc:TaxExclusiveAmount currencyID="EUR">20485.60</cbc:TaxExclusiveAmount>
-        <cbc:TaxInclusiveAmount currencyID="EUR">21359.60</cbc:TaxInclusiveAmount>
-        <cbc:AllowanceTotalAmount currencyID="EUR">500.00</cbc:AllowanceTotalAmount>
-        <cbc:ChargeTotalAmount currencyID="EUR">100.00</cbc:ChargeTotalAmount>
-        <cbc:PrepaidAmount currencyID="EUR">5000.00</cbc:PrepaidAmount>
-        <cbc:PayableRoundingAmount currencyID="EUR">0.00</cbc:PayableRoundingAmount>
-        <cbc:PayableAmount currencyID="EUR">16359.60</cbc:PayableAmount>
-    </cac:LegalMonetaryTotal>
-    <cac:InvoiceLine>
-        <cbc:ID>1</cbc:ID>
-        <cbc:Note>Standard 19% VAT line with discount &amp; charge</cbc:Note>
-        <cbc:InvoicedQuantity unitCode="H87">5</cbc:InvoicedQuantity>
-        <cbc:LineExtensionAmount currencyID="EUR">5000.00</cbc:LineExtensionAmount>
-        <cbc:AccountingCost>ABC-001</cbc:AccountingCost>
-        <cac:InvoicePeriod>
-            <cbc:StartDate>2026-11-01</cbc:StartDate>
-            <cbc:EndDate>2026-11-15</cbc:EndDate>
-        </cac:InvoicePeriod>
-        <cac:OrderLineReference>
-            <cbc:LineID>10</cbc:LineID>
-        </cac:OrderLineReference>
-        <cac:DocumentReference>
-            <cbc:ID schemeID="ABT">LINE-OBJ-1</cbc:ID>
-            <cbc:DocumentTypeCode>130</cbc:DocumentTypeCode>
-        </cac:DocumentReference>
-        <cac:AllowanceCharge>
-            <cbc:ChargeIndicator>false</cbc:ChargeIndicator>
-            <cbc:AllowanceChargeReasonCode>95</cbc:AllowanceChargeReasonCode>
-            <cbc:AllowanceChargeReason>Line Discount</cbc:AllowanceChargeReason>
-            <cbc:Amount currencyID="EUR">50.00</cbc:Amount>
-        </cac:AllowanceCharge>
-        <cac:AllowanceCharge>
-            <cbc:ChargeIndicator>true</cbc:ChargeIndicator>
-            <cbc:AllowanceChargeReasonCode>CG</cbc:AllowanceChargeReasonCode>
-            <cbc:AllowanceChargeReason>Packaging</cbc:AllowanceChargeReason>
-            <cbc:Amount currencyID="EUR">50.00</cbc:Amount>
-        </cac:AllowanceCharge>
-        <cac:Item>
-            <cbc:Description>Enterprise Server Hardware Unit</cbc:Description>
-            <cbc:Name>Server Rack X1</cbc:Name>
-            <cac:BuyersItemIdentification>
-                <cbc:ID>BUY-001</cbc:ID>
-            </cac:BuyersItemIdentification>
-            <cac:SellersItemIdentification>
-                <cbc:ID>SEL-001</cbc:ID>
-            </cac:SellersItemIdentification>
-            <cac:StandardItemIdentification>
-                <cbc:ID schemeID="0160">04012345123456</cbc:ID>
-            </cac:StandardItemIdentification>
-            <cac:OriginCountry>
-                <cbc:IdentificationCode>DE</cbc:IdentificationCode>
-            </cac:OriginCountry>
-            <cac:CommodityClassification>
-                <cbc:ItemClassificationCode listID="STI" listVersionID="1.0">84715000</cbc:ItemClassificationCode>
-            </cac:CommodityClassification>
-            <cac:ClassifiedTaxCategory>
-                <cbc:ID>S</cbc:ID>
-                <cbc:Percent>19</cbc:Percent>
-                <cac:TaxScheme>
-                    <cbc:ID>VAT</cbc:ID>
-                </cac:TaxScheme>
-            </cac:ClassifiedTaxCategory>
-            <cac:AdditionalItemProperty>
-                <cbc:Name>Colour</cbc:Name>
-                <cbc:Value>Slate</cbc:Value>
-            </cac:AdditionalItemProperty>
-        </cac:Item>
-        <cac:Price>
-            <cbc:PriceAmount currencyID="EUR">1000.00</cbc:PriceAmount>
-            <cbc:BaseQuantity unitCode="H87">1</cbc:BaseQuantity>
-            <cac:AllowanceCharge>
-                <cbc:ChargeIndicator>false</cbc:ChargeIndicator>
-                <cbc:Amount currencyID="EUR">50.00</cbc:Amount>
-                <cbc:BaseAmount currencyID="EUR">1050.00</cbc:BaseAmount>
-            </cac:AllowanceCharge>
-        </cac:Price>
-    </cac:InvoiceLine>
-    <cac:InvoiceLine>
-        <cbc:ID>2</cbc:ID>
-        <cbc:InvoicedQuantity unitCode="H87">10</cbc:InvoicedQuantity>
-        <cbc:LineExtensionAmount currencyID="EUR">3900.00</cbc:LineExtensionAmount>
-        <cac:Item>
-            <cbc:Name>Exempt Advisory Service</cbc:Name>
-            <cac:ClassifiedTaxCategory>
-                <cbc:ID>E</cbc:ID>
-                <cbc:Percent>0</cbc:Percent>
-                <cac:TaxScheme>
-                    <cbc:ID>VAT</cbc:ID>
-                </cac:TaxScheme>
-            </cac:ClassifiedTaxCategory>
-        </cac:Item>
-        <cac:Price>
-            <cbc:PriceAmount currencyID="EUR">390.00</cbc:PriceAmount>
-        </cac:Price>
-    </cac:InvoiceLine>
-    <cac:InvoiceLine>
-        <cbc:ID>3</cbc:ID>
-        <cbc:InvoicedQuantity unitCode="H87">10</cbc:InvoicedQuantity>
-        <cbc:LineExtensionAmount currencyID="EUR">4400.00</cbc:LineExtensionAmount>
-        <cac:Item>
-            <cbc:Name>Intra-Community Machinery Delivery</cbc:Name>
-            <cac:ClassifiedTaxCategory>
-                <cbc:ID>K</cbc:ID>
-                <cbc:Percent>0</cbc:Percent>
-                <cac:TaxScheme>
-                    <cbc:ID>VAT</cbc:ID>
-                </cac:TaxScheme>
-            </cac:ClassifiedTaxCategory>
-        </cac:Item>
-        <cac:Price>
-            <cbc:PriceAmount currencyID="EUR">440.00</cbc:PriceAmount>
-        </cac:Price>
-    </cac:InvoiceLine>
-    <cac:InvoiceLine>
-        <cbc:ID>4</cbc:ID>
-        <cbc:InvoicedQuantity unitCode="H87">20</cbc:InvoicedQuantity>
-        <cbc:LineExtensionAmount currencyID="EUR">3000.00</cbc:LineExtensionAmount>
-        <cac:Item>
-            <cbc:Name>Reverse Charge Construction Subcontract</cbc:Name>
-            <cac:ClassifiedTaxCategory>
-                <cbc:ID>AE</cbc:ID>
-                <cbc:Percent>0</cbc:Percent>
-                <cac:TaxScheme>
-                    <cbc:ID>VAT</cbc:ID>
-                </cac:TaxScheme>
-            </cac:ClassifiedTaxCategory>
-        </cac:Item>
-        <cac:Price>
-            <cbc:PriceAmount currencyID="EUR">150.00</cbc:PriceAmount>
-        </cac:Price>
-    </cac:InvoiceLine>
-    <cac:InvoiceLine>
-        <cbc:ID>5</cbc:ID>
-        <cbc:InvoicedQuantity unitCode="H87">25</cbc:InvoicedQuantity>
-        <cbc:LineExtensionAmount currencyID="EUR">2000.00</cbc:LineExtensionAmount>
-        <cac:Item>
-            <cbc:Name>Zero-rated Intra-Community Goods</cbc:Name>
-            <cac:ClassifiedTaxCategory>
-                <cbc:ID>Z</cbc:ID>
-                <cbc:Percent>0</cbc:Percent>
-                <cac:TaxScheme>
-                    <cbc:ID>VAT</cbc:ID>
-                </cac:TaxScheme>
-            </cac:ClassifiedTaxCategory>
-        </cac:Item>
-        <cac:Price>
-            <cbc:PriceAmount currencyID="EUR">80.00</cbc:PriceAmount>
-        </cac:Price>
-    </cac:InvoiceLine>
-    <cac:InvoiceLine>
-        <cbc:ID>6</cbc:ID>
-        <cbc:InvoicedQuantity unitCode="C62">1000</cbc:InvoicedQuantity>
-        <cbc:LineExtensionAmount currencyID="EUR">1235.60</cbc:LineExtensionAmount>
-        <cac:Item>
-            <cbc:Name>Precision Telemetry Module (4-decimal price)</cbc:Name>
-            <cac:ClassifiedTaxCategory>
-                <cbc:ID>Z</cbc:ID>
-                <cbc:Percent>0</cbc:Percent>
-                <cac:TaxScheme><cbc:ID>VAT</cbc:ID></cac:TaxScheme>
-            </cac:ClassifiedTaxCategory>
-        </cac:Item>
-        <cac:Price>
-            <cbc:PriceAmount currencyID="EUR">1.235600</cbc:PriceAmount>
-            <cbc:BaseQuantity unitCode="C62">1</cbc:BaseQuantity>
-        </cac:Price>
-    </cac:InvoiceLine>
-    <cac:InvoiceLine>
-        <cbc:ID>7</cbc:ID>
-        <cbc:InvoicedQuantity unitCode="C62">1000</cbc:InvoicedQuantity>
-        <cbc:LineExtensionAmount currencyID="EUR">1350.00</cbc:LineExtensionAmount>
-        <cac:Item>
-            <cbc:Name>Export Sensor Kit (2-decimal normalized price)</cbc:Name>
-            <cac:ClassifiedTaxCategory>
-                <cbc:ID>Z</cbc:ID>
-                <cbc:Percent>0</cbc:Percent>
-                <cac:TaxScheme><cbc:ID>VAT</cbc:ID></cac:TaxScheme>
-            </cac:ClassifiedTaxCategory>
-        </cac:Item>
-        <cac:Price>
-            <cbc:PriceAmount currencyID="EUR">1.35000</cbc:PriceAmount>
-            <cbc:BaseQuantity unitCode="C62">1</cbc:BaseQuantity>
-        </cac:Price>
-    </cac:InvoiceLine>
-</Invoice>
+<rsm:CrossIndustryInvoice xmlns:a="urn:un:unece:uncefact:data:standard:QualifiedDataType:100" xmlns:rsm="urn:un:unece:uncefact:data:standard:CrossIndustryInvoice:100" xmlns:ram="urn:un:unece:uncefact:data:standard:ReusableAggregateBusinessInformationEntity:100" xmlns:qdt="urn:un:unece:uncefact:data:standard:QualifiedDataType:100" xmlns:udt="urn:un:unece:uncefact:data:standard:UnqualifiedDataType:100" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <rsm:ExchangedDocumentContext>
+    <ram:BusinessProcessSpecifiedDocumentContextParameter>
+      <ram:ID>urn:fdc:peppol.eu:2017:poacc:billing:01:1.0</ram:ID>
+    </ram:BusinessProcessSpecifiedDocumentContextParameter>
+    <ram:GuidelineSpecifiedDocumentContextParameter>
+      <ram:ID>urn:cen.eu:en16931:2017</ram:ID>
+    </ram:GuidelineSpecifiedDocumentContextParameter>
+  </rsm:ExchangedDocumentContext>
+  <rsm:ExchangedDocument>
+    <ram:ID>DE-EXT-2026-001</ram:ID>
+    <ram:TypeCode>380</ram:TypeCode>
+    <ram:IssueDateTime>
+      <udt:DateTimeString format="102">20261120</udt:DateTimeString>
+    </ram:IssueDateTime>
+    <ram:IncludedNote>
+      <ram:Content>Complex 5-tax-category German B2B invoice adapted from UAE PINT extensive sample</ram:Content>
+    </ram:IncludedNote>
+    <ram:IncludedNote>
+      <ram:Content>Handelsregister Amtsgericht München HRB 123456</ram:Content>
+      <ram:SubjectCode>REG</ram:SubjectCode>
+    </ram:IncludedNote>
+  </rsm:ExchangedDocument>
+  <rsm:SupplyChainTradeTransaction>
+    <ram:IncludedSupplyChainTradeLineItem>
+      <ram:AssociatedDocumentLineDocument>
+        <ram:LineID>1</ram:LineID>
+        <ram:IncludedNote>
+          <ram:Content>Standard 19% VAT line with discount &amp; charge</ram:Content>
+        </ram:IncludedNote>
+      </ram:AssociatedDocumentLineDocument>
+      <ram:SpecifiedTradeProduct>
+        <ram:GlobalID schemeID="0160">04012345123456</ram:GlobalID>
+        <ram:SellerAssignedID>SEL-001</ram:SellerAssignedID>
+        <ram:BuyerAssignedID>BUY-001</ram:BuyerAssignedID>
+        <ram:Name>Server Rack X1</ram:Name>
+        <ram:Description>Enterprise Server Hardware Unit</ram:Description>
+        <ram:ApplicableProductCharacteristic>
+          <ram:Description>Colour</ram:Description>
+          <ram:Value>Slate</ram:Value>
+        </ram:ApplicableProductCharacteristic>
+        <ram:DesignatedProductClassification>
+          <ram:ClassCode listID="STI" listVersionID="1.0">84715000</ram:ClassCode>
+        </ram:DesignatedProductClassification>
+        <ram:OriginTradeCountry>
+          <ram:ID>DE</ram:ID>
+        </ram:OriginTradeCountry>
+      </ram:SpecifiedTradeProduct>
+      <ram:SpecifiedLineTradeAgreement>
+        <ram:BuyerOrderReferencedDocument>
+          <ram:LineID>10</ram:LineID>
+        </ram:BuyerOrderReferencedDocument>
+        <ram:GrossPriceProductTradePrice>
+          <ram:ChargeAmount>1050.00</ram:ChargeAmount>
+          <ram:BasisQuantity unitCode="H87">1</ram:BasisQuantity>
+          <ram:AppliedTradeAllowanceCharge>
+            <ram:ChargeIndicator>
+              <udt:Indicator>false</udt:Indicator>
+            </ram:ChargeIndicator>
+            <ram:ActualAmount>50.00</ram:ActualAmount>
+          </ram:AppliedTradeAllowanceCharge>
+        </ram:GrossPriceProductTradePrice>
+        <ram:NetPriceProductTradePrice>
+          <ram:ChargeAmount>1000.00</ram:ChargeAmount>
+          <ram:BasisQuantity unitCode="H87">1</ram:BasisQuantity>
+        </ram:NetPriceProductTradePrice>
+      </ram:SpecifiedLineTradeAgreement>
+      <ram:SpecifiedLineTradeDelivery>
+        <ram:BilledQuantity unitCode="H87">5</ram:BilledQuantity>
+      </ram:SpecifiedLineTradeDelivery>
+      <ram:SpecifiedLineTradeSettlement>
+        <ram:ApplicableTradeTax>
+          <ram:TypeCode>VAT</ram:TypeCode>
+          <ram:CategoryCode>S</ram:CategoryCode>
+          <ram:RateApplicablePercent>19</ram:RateApplicablePercent>
+        </ram:ApplicableTradeTax>
+        <ram:BillingSpecifiedPeriod>
+          <ram:StartDateTime>
+            <udt:DateTimeString format="102">20261101</udt:DateTimeString>
+          </ram:StartDateTime>
+          <ram:EndDateTime>
+            <udt:DateTimeString format="102">20261115</udt:DateTimeString>
+          </ram:EndDateTime>
+        </ram:BillingSpecifiedPeriod>
+        <ram:SpecifiedTradeAllowanceCharge>
+          <ram:ChargeIndicator>
+            <udt:Indicator>false</udt:Indicator>
+          </ram:ChargeIndicator>
+          <ram:ActualAmount>50.00</ram:ActualAmount>
+          <ram:ReasonCode>95</ram:ReasonCode>
+          <ram:Reason>Line Discount</ram:Reason>
+        </ram:SpecifiedTradeAllowanceCharge>
+        <ram:SpecifiedTradeAllowanceCharge>
+          <ram:ChargeIndicator>
+            <udt:Indicator>true</udt:Indicator>
+          </ram:ChargeIndicator>
+          <ram:ActualAmount>50.00</ram:ActualAmount>
+          <ram:ReasonCode>CG</ram:ReasonCode>
+          <ram:Reason>Packaging</ram:Reason>
+        </ram:SpecifiedTradeAllowanceCharge>
+        <ram:SpecifiedTradeSettlementLineMonetarySummation>
+          <ram:LineTotalAmount>5000.00</ram:LineTotalAmount>
+        </ram:SpecifiedTradeSettlementLineMonetarySummation>
+        <ram:AdditionalReferencedDocument>
+          <ram:IssuerAssignedID>LINE-OBJ-1</ram:IssuerAssignedID>
+          <ram:TypeCode>130</ram:TypeCode>
+          <ram:ReferenceTypeCode>ABT</ram:ReferenceTypeCode>
+        </ram:AdditionalReferencedDocument>
+        <ram:ReceivableSpecifiedTradeAccountingAccount>
+          <ram:ID>ABC-001</ram:ID>
+        </ram:ReceivableSpecifiedTradeAccountingAccount>
+      </ram:SpecifiedLineTradeSettlement>
+    </ram:IncludedSupplyChainTradeLineItem>
+    <ram:IncludedSupplyChainTradeLineItem>
+      <ram:AssociatedDocumentLineDocument>
+        <ram:LineID>2</ram:LineID>
+      </ram:AssociatedDocumentLineDocument>
+      <ram:SpecifiedTradeProduct>
+        <ram:Name>Exempt Advisory Service</ram:Name>
+      </ram:SpecifiedTradeProduct>
+      <ram:SpecifiedLineTradeAgreement>
+        <ram:NetPriceProductTradePrice>
+          <ram:ChargeAmount>390.00</ram:ChargeAmount>
+        </ram:NetPriceProductTradePrice>
+      </ram:SpecifiedLineTradeAgreement>
+      <ram:SpecifiedLineTradeDelivery>
+        <ram:BilledQuantity unitCode="H87">10</ram:BilledQuantity>
+      </ram:SpecifiedLineTradeDelivery>
+      <ram:SpecifiedLineTradeSettlement>
+        <ram:ApplicableTradeTax>
+          <ram:TypeCode>VAT</ram:TypeCode>
+          <ram:CategoryCode>E</ram:CategoryCode>
+          <ram:RateApplicablePercent>0</ram:RateApplicablePercent>
+        </ram:ApplicableTradeTax>
+        <ram:SpecifiedTradeSettlementLineMonetarySummation>
+          <ram:LineTotalAmount>3900.00</ram:LineTotalAmount>
+        </ram:SpecifiedTradeSettlementLineMonetarySummation>
+      </ram:SpecifiedLineTradeSettlement>
+    </ram:IncludedSupplyChainTradeLineItem>
+    <ram:IncludedSupplyChainTradeLineItem>
+      <ram:AssociatedDocumentLineDocument>
+        <ram:LineID>3</ram:LineID>
+      </ram:AssociatedDocumentLineDocument>
+      <ram:SpecifiedTradeProduct>
+        <ram:Name>Intra-Community Machinery Delivery</ram:Name>
+      </ram:SpecifiedTradeProduct>
+      <ram:SpecifiedLineTradeAgreement>
+        <ram:NetPriceProductTradePrice>
+          <ram:ChargeAmount>440.00</ram:ChargeAmount>
+        </ram:NetPriceProductTradePrice>
+      </ram:SpecifiedLineTradeAgreement>
+      <ram:SpecifiedLineTradeDelivery>
+        <ram:BilledQuantity unitCode="H87">10</ram:BilledQuantity>
+      </ram:SpecifiedLineTradeDelivery>
+      <ram:SpecifiedLineTradeSettlement>
+        <ram:ApplicableTradeTax>
+          <ram:TypeCode>VAT</ram:TypeCode>
+          <ram:CategoryCode>K</ram:CategoryCode>
+          <ram:RateApplicablePercent>0</ram:RateApplicablePercent>
+        </ram:ApplicableTradeTax>
+        <ram:SpecifiedTradeSettlementLineMonetarySummation>
+          <ram:LineTotalAmount>4400.00</ram:LineTotalAmount>
+        </ram:SpecifiedTradeSettlementLineMonetarySummation>
+      </ram:SpecifiedLineTradeSettlement>
+    </ram:IncludedSupplyChainTradeLineItem>
+    <ram:IncludedSupplyChainTradeLineItem>
+      <ram:AssociatedDocumentLineDocument>
+        <ram:LineID>4</ram:LineID>
+      </ram:AssociatedDocumentLineDocument>
+      <ram:SpecifiedTradeProduct>
+        <ram:Name>Reverse Charge Construction Subcontract</ram:Name>
+      </ram:SpecifiedTradeProduct>
+      <ram:SpecifiedLineTradeAgreement>
+        <ram:NetPriceProductTradePrice>
+          <ram:ChargeAmount>150.00</ram:ChargeAmount>
+        </ram:NetPriceProductTradePrice>
+      </ram:SpecifiedLineTradeAgreement>
+      <ram:SpecifiedLineTradeDelivery>
+        <ram:BilledQuantity unitCode="H87">20</ram:BilledQuantity>
+      </ram:SpecifiedLineTradeDelivery>
+      <ram:SpecifiedLineTradeSettlement>
+        <ram:ApplicableTradeTax>
+          <ram:TypeCode>VAT</ram:TypeCode>
+          <ram:CategoryCode>AE</ram:CategoryCode>
+          <ram:RateApplicablePercent>0</ram:RateApplicablePercent>
+        </ram:ApplicableTradeTax>
+        <ram:SpecifiedTradeSettlementLineMonetarySummation>
+          <ram:LineTotalAmount>3000.00</ram:LineTotalAmount>
+        </ram:SpecifiedTradeSettlementLineMonetarySummation>
+      </ram:SpecifiedLineTradeSettlement>
+    </ram:IncludedSupplyChainTradeLineItem>
+    <ram:IncludedSupplyChainTradeLineItem>
+      <ram:AssociatedDocumentLineDocument>
+        <ram:LineID>5</ram:LineID>
+      </ram:AssociatedDocumentLineDocument>
+      <ram:SpecifiedTradeProduct>
+        <ram:Name>Zero-rated Intra-Community Goods</ram:Name>
+      </ram:SpecifiedTradeProduct>
+      <ram:SpecifiedLineTradeAgreement>
+        <ram:NetPriceProductTradePrice>
+          <ram:ChargeAmount>80.00</ram:ChargeAmount>
+        </ram:NetPriceProductTradePrice>
+      </ram:SpecifiedLineTradeAgreement>
+      <ram:SpecifiedLineTradeDelivery>
+        <ram:BilledQuantity unitCode="H87">25</ram:BilledQuantity>
+      </ram:SpecifiedLineTradeDelivery>
+      <ram:SpecifiedLineTradeSettlement>
+        <ram:ApplicableTradeTax>
+          <ram:TypeCode>VAT</ram:TypeCode>
+          <ram:CategoryCode>Z</ram:CategoryCode>
+          <ram:RateApplicablePercent>0</ram:RateApplicablePercent>
+        </ram:ApplicableTradeTax>
+        <ram:SpecifiedTradeSettlementLineMonetarySummation>
+          <ram:LineTotalAmount>2000.00</ram:LineTotalAmount>
+        </ram:SpecifiedTradeSettlementLineMonetarySummation>
+      </ram:SpecifiedLineTradeSettlement>
+    </ram:IncludedSupplyChainTradeLineItem>
+    <ram:IncludedSupplyChainTradeLineItem>
+      <ram:AssociatedDocumentLineDocument>
+        <ram:LineID>6</ram:LineID>
+      </ram:AssociatedDocumentLineDocument>
+      <ram:SpecifiedTradeProduct>
+        <ram:Name>Precision Telemetry Module (4-decimal price)</ram:Name>
+      </ram:SpecifiedTradeProduct>
+      <ram:SpecifiedLineTradeAgreement>
+        <ram:NetPriceProductTradePrice>
+          <ram:ChargeAmount>1.235600</ram:ChargeAmount>
+          <ram:BasisQuantity unitCode="C62">1</ram:BasisQuantity>
+        </ram:NetPriceProductTradePrice>
+      </ram:SpecifiedLineTradeAgreement>
+      <ram:SpecifiedLineTradeDelivery>
+        <ram:BilledQuantity unitCode="C62">1000</ram:BilledQuantity>
+      </ram:SpecifiedLineTradeDelivery>
+      <ram:SpecifiedLineTradeSettlement>
+        <ram:ApplicableTradeTax>
+          <ram:TypeCode>VAT</ram:TypeCode>
+          <ram:CategoryCode>Z</ram:CategoryCode>
+          <ram:RateApplicablePercent>0</ram:RateApplicablePercent>
+        </ram:ApplicableTradeTax>
+        <ram:SpecifiedTradeSettlementLineMonetarySummation>
+          <ram:LineTotalAmount>1235.60</ram:LineTotalAmount>
+        </ram:SpecifiedTradeSettlementLineMonetarySummation>
+      </ram:SpecifiedLineTradeSettlement>
+    </ram:IncludedSupplyChainTradeLineItem>
+    <ram:IncludedSupplyChainTradeLineItem>
+      <ram:AssociatedDocumentLineDocument>
+        <ram:LineID>7</ram:LineID>
+      </ram:AssociatedDocumentLineDocument>
+      <ram:SpecifiedTradeProduct>
+        <ram:Name>Export Sensor Kit (2-decimal normalized price)</ram:Name>
+      </ram:SpecifiedTradeProduct>
+      <ram:SpecifiedLineTradeAgreement>
+        <ram:NetPriceProductTradePrice>
+          <ram:ChargeAmount>1.35000</ram:ChargeAmount>
+          <ram:BasisQuantity unitCode="C62">1</ram:BasisQuantity>
+        </ram:NetPriceProductTradePrice>
+      </ram:SpecifiedLineTradeAgreement>
+      <ram:SpecifiedLineTradeDelivery>
+        <ram:BilledQuantity unitCode="C62">1000</ram:BilledQuantity>
+      </ram:SpecifiedLineTradeDelivery>
+      <ram:SpecifiedLineTradeSettlement>
+        <ram:ApplicableTradeTax>
+          <ram:TypeCode>VAT</ram:TypeCode>
+          <ram:CategoryCode>Z</ram:CategoryCode>
+          <ram:RateApplicablePercent>0</ram:RateApplicablePercent>
+        </ram:ApplicableTradeTax>
+        <ram:SpecifiedTradeSettlementLineMonetarySummation>
+          <ram:LineTotalAmount>1350.00</ram:LineTotalAmount>
+        </ram:SpecifiedTradeSettlementLineMonetarySummation>
+      </ram:SpecifiedLineTradeSettlement>
+    </ram:IncludedSupplyChainTradeLineItem>
+    <ram:ApplicableHeaderTradeAgreement>
+      <ram:BuyerReference>991-12345-67</ram:BuyerReference>
+      <ram:SellerTradeParty>
+        <ram:GlobalID schemeID="0088">4000000000001</ram:GlobalID>
+        <ram:Name>München Tech GmbH</ram:Name>
+        <ram:Description>GmbH</ram:Description>
+        <ram:SpecifiedLegalOrganization>
+          <ram:ID>HRB123456</ram:ID>
+          <ram:TradingBusinessName>München Tech Trade GmbH</ram:TradingBusinessName>
+        </ram:SpecifiedLegalOrganization>
+        <ram:DefinedTradeContact>
+          <ram:PersonName>Max Mustermann</ram:PersonName>
+          <ram:TelephoneUniversalCommunication>
+            <ram:CompleteNumber>+49 89 1234567</ram:CompleteNumber>
+          </ram:TelephoneUniversalCommunication>
+          <ram:EmailURIUniversalCommunication>
+            <ram:URIID>billing@muenchen-tech.de</ram:URIID>
+          </ram:EmailURIUniversalCommunication>
+        </ram:DefinedTradeContact>
+        <ram:PostalTradeAddress>
+          <ram:PostcodeCode>80539</ram:PostcodeCode>
+          <ram:LineOne>Maximilianstraße 10</ram:LineOne>
+          <ram:LineTwo>Gebäude B</ram:LineTwo>
+          <ram:LineThree>Eingang Nord</ram:LineThree>
+          <ram:CityName>München</ram:CityName>
+          <ram:CountryID>DE</ram:CountryID>
+          <ram:CountrySubDivisionName>Bayern</ram:CountrySubDivisionName>
+        </ram:PostalTradeAddress>
+        <ram:URIUniversalCommunication>
+          <ram:URIID schemeID="0204">9930:de123456789</ram:URIID>
+        </ram:URIUniversalCommunication>
+        <ram:SpecifiedTaxRegistration>
+          <ram:ID schemeID="VA">DE123456789</ram:ID>
+        </ram:SpecifiedTaxRegistration>
+        <ram:SpecifiedTaxRegistration>
+          <ram:ID schemeID="FC">143/123/12345</ram:ID>
+        </ram:SpecifiedTaxRegistration>
+      </ram:SellerTradeParty>
+      <ram:BuyerTradeParty>
+        <ram:GlobalID schemeID="0088">4000000000002</ram:GlobalID>
+        <ram:Name>Berlin Handel Aktiengesellschaft</ram:Name>
+        <ram:SpecifiedLegalOrganization>
+          <ram:ID>HRB98765</ram:ID>
+          <ram:TradingBusinessName>Berlin Handel AG</ram:TradingBusinessName>
+        </ram:SpecifiedLegalOrganization>
+        <ram:DefinedTradeContact>
+          <ram:PersonName>Erika Musterfrau</ram:PersonName>
+          <ram:TelephoneUniversalCommunication>
+            <ram:CompleteNumber>+49 30 9876543</ram:CompleteNumber>
+          </ram:TelephoneUniversalCommunication>
+          <ram:EmailURIUniversalCommunication>
+            <ram:URIID>ap@berlin-handel.de</ram:URIID>
+          </ram:EmailURIUniversalCommunication>
+        </ram:DefinedTradeContact>
+        <ram:PostalTradeAddress>
+          <ram:PostcodeCode>10117</ram:PostcodeCode>
+          <ram:LineOne>Friedrichstraße 100</ram:LineOne>
+          <ram:LineTwo>4. OG</ram:LineTwo>
+          <ram:LineThree>Postfach 12</ram:LineThree>
+          <ram:CityName>Berlin</ram:CityName>
+          <ram:CountryID>DE</ram:CountryID>
+          <ram:CountrySubDivisionName>Berlin</ram:CountrySubDivisionName>
+        </ram:PostalTradeAddress>
+        <ram:URIUniversalCommunication>
+          <ram:URIID schemeID="0204">991-12345-67</ram:URIID>
+        </ram:URIUniversalCommunication>
+        <ram:SpecifiedTaxRegistration>
+          <ram:ID schemeID="VA">DE987654321</ram:ID>
+        </ram:SpecifiedTaxRegistration>
+      </ram:BuyerTradeParty>
+      <ram:SellerTaxRepresentativeTradeParty>
+        <ram:Name>Steuerberatung Süd GmbH</ram:Name>
+        <ram:PostalTradeAddress>
+          <ram:PostcodeCode>80331</ram:PostcodeCode>
+          <ram:LineOne>Sonnenstraße 5</ram:LineOne>
+          <ram:CityName>München</ram:CityName>
+          <ram:CountryID>DE</ram:CountryID>
+          <ram:CountrySubDivisionName>Bayern</ram:CountrySubDivisionName>
+        </ram:PostalTradeAddress>
+        <ram:SpecifiedTaxRegistration>
+          <ram:ID schemeID="VA">DE222333444</ram:ID>
+        </ram:SpecifiedTaxRegistration>
+      </ram:SellerTaxRepresentativeTradeParty>
+      <ram:SellerOrderReferencedDocument>
+        <ram:IssuerAssignedID>SO-2026-001</ram:IssuerAssignedID>
+      </ram:SellerOrderReferencedDocument>
+      <ram:BuyerOrderReferencedDocument>
+        <ram:IssuerAssignedID>PO-2026-001</ram:IssuerAssignedID>
+      </ram:BuyerOrderReferencedDocument>
+      <ram:ContractReferencedDocument>
+        <ram:IssuerAssignedID>CTR-2026-01</ram:IssuerAssignedID>
+      </ram:ContractReferencedDocument>
+      <ram:AdditionalReferencedDocument>
+        <ram:IssuerAssignedID>OBJ-DE-991</ram:IssuerAssignedID>
+        <ram:TypeCode>130</ram:TypeCode>
+        <ram:ReferenceTypeCode>ABT</ram:ReferenceTypeCode>
+      </ram:AdditionalReferencedDocument>
+      <ram:AdditionalReferencedDocument>
+        <ram:IssuerAssignedID>DR-INV-001</ram:IssuerAssignedID>
+        <ram:URIID>https://example.de/terms.pdf</ram:URIID>
+        <ram:TypeCode>916</ram:TypeCode>
+        <ram:Name>Invoice Terms Link</ram:Name>
+      </ram:AdditionalReferencedDocument>
+      <ram:AdditionalReferencedDocument>
+        <ram:IssuerAssignedID>DR-INV-02</ram:IssuerAssignedID>
+        <ram:TypeCode>916</ram:TypeCode>
+        <ram:Name>Embedded Specification PDF</ram:Name>
+        <ram:AttachmentBinaryObject mimeCode="application/pdf" filename="Sample_spec.pdf">JVBERi0xLjQKMSAwIG9iago8PCAvVHlwZSAvQ2F0YWxvZyAvUGFnZXMgMiAwIFIgPj4KZW5kb2JqCjIgMCBvYmoKPDwgL1R5cGUgL1BhZ2VzIC9LaWRzIFszIDAgUl0gL0NvdW50IDEgPj4KZW5kb2JqCjMgMCBvYmoKPDwgL1R5cGUgL1BhZ2UgL1BhcmVudCAyIDAgUiAvTWVkaWFCb3ggWzAgMCA1OTUgODQyXSA+PgplbmRvYmoKdHJhaWxlcgo8PCAvUm9vdCAxIDAgUiA+PgolJUVPRgo=</ram:AttachmentBinaryObject>
+      </ram:AdditionalReferencedDocument>
+      <ram:AdditionalReferencedDocument>
+        <ram:IssuerAssignedID>LOT-2026-01</ram:IssuerAssignedID>
+        <ram:TypeCode>50</ram:TypeCode>
+      </ram:AdditionalReferencedDocument>
+      <ram:SpecifiedProcuringProject>
+        <ram:ID>PRJ-2026-01</ram:ID>
+        <ram:Name>Project Reference</ram:Name>
+      </ram:SpecifiedProcuringProject>
+    </ram:ApplicableHeaderTradeAgreement>
+    <ram:ApplicableHeaderTradeDelivery>
+      <ram:ShipToTradeParty>
+        <ram:GlobalID schemeID="0088">4000000000009</ram:GlobalID>
+        <ram:Name>Hamburg Logistik GmbH</ram:Name>
+        <ram:PostalTradeAddress>
+          <ram:PostcodeCode>20457</ram:PostcodeCode>
+          <ram:LineOne>Lagerstraße 20</ram:LineOne>
+          <ram:LineTwo>Tor 3</ram:LineTwo>
+          <ram:LineThree>Rampe 4</ram:LineThree>
+          <ram:CityName>Hamburg</ram:CityName>
+          <ram:CountryID>DE</ram:CountryID>
+          <ram:CountrySubDivisionName>Hamburg</ram:CountrySubDivisionName>
+        </ram:PostalTradeAddress>
+      </ram:ShipToTradeParty>
+      <ram:ActualDeliverySupplyChainEvent>
+        <ram:OccurrenceDateTime>
+          <udt:DateTimeString format="102">20261118</udt:DateTimeString>
+        </ram:OccurrenceDateTime>
+      </ram:ActualDeliverySupplyChainEvent>
+      <ram:DespatchAdviceReferencedDocument>
+        <ram:IssuerAssignedID>DAR-2026-01</ram:IssuerAssignedID>
+      </ram:DespatchAdviceReferencedDocument>
+      <ram:ReceivingAdviceReferencedDocument>
+        <ram:IssuerAssignedID>RAR-2026-01</ram:IssuerAssignedID>
+      </ram:ReceivingAdviceReferencedDocument>
+    </ram:ApplicableHeaderTradeDelivery>
+    <ram:ApplicableHeaderTradeSettlement>
+      <ram:PaymentReference>DE-EXT-2026-001</ram:PaymentReference>
+      <ram:InvoiceCurrencyCode>EUR</ram:InvoiceCurrencyCode>
+      <ram:PayeeTradeParty>
+        <ram:GlobalID schemeID="0088">4000000000003</ram:GlobalID>
+        <ram:Name>München Factoring GmbH</ram:Name>
+        <ram:SpecifiedLegalOrganization>
+          <ram:ID>HRB55555</ram:ID>
+        </ram:SpecifiedLegalOrganization>
+      </ram:PayeeTradeParty>
+      <ram:SpecifiedTradeSettlementPaymentMeans>
+        <ram:TypeCode>58</ram:TypeCode>
+        <ram:Information>SEPA credit transfer</ram:Information>
+        <ram:PayeePartyCreditorFinancialAccount>
+          <ram:IBANID>DE89370400440532013000</ram:IBANID>
+          <ram:AccountName>München Factoring GmbH</ram:AccountName>
+        </ram:PayeePartyCreditorFinancialAccount>
+        <ram:PayeeSpecifiedCreditorFinancialInstitution>
+          <ram:BICID>COBADEFFXXX</ram:BICID>
+        </ram:PayeeSpecifiedCreditorFinancialInstitution>
+      </ram:SpecifiedTradeSettlementPaymentMeans>
+      <ram:ApplicableTradeTax>
+        <ram:CalculatedAmount>874.00</ram:CalculatedAmount>
+        <ram:TypeCode>VAT</ram:TypeCode>
+        <ram:BasisAmount>4600.00</ram:BasisAmount>
+        <ram:CategoryCode>S</ram:CategoryCode>
+        <ram:TaxPointDate>
+          <udt:DateString format="102">20261119</udt:DateString>
+        </ram:TaxPointDate>
+        <ram:RateApplicablePercent>19</ram:RateApplicablePercent>
+      </ram:ApplicableTradeTax>
+      <ram:ApplicableTradeTax>
+        <ram:CalculatedAmount>0.00</ram:CalculatedAmount>
+        <ram:TypeCode>VAT</ram:TypeCode>
+        <ram:ExemptionReason>Exempt pursuant to § 4 UStG</ram:ExemptionReason>
+        <ram:BasisAmount>3900.00</ram:BasisAmount>
+        <ram:CategoryCode>E</ram:CategoryCode>
+        <ram:ExemptionReasonCode>VATEX-EU-132-1G</ram:ExemptionReasonCode>
+        <ram:RateApplicablePercent>0</ram:RateApplicablePercent>
+      </ram:ApplicableTradeTax>
+      <ram:ApplicableTradeTax>
+        <ram:CalculatedAmount>0.00</ram:CalculatedAmount>
+        <ram:TypeCode>VAT</ram:TypeCode>
+        <ram:ExemptionReason>Intra-community supply (§ 4 Nr. 1b UStG)</ram:ExemptionReason>
+        <ram:BasisAmount>4400.00</ram:BasisAmount>
+        <ram:CategoryCode>K</ram:CategoryCode>
+        <ram:ExemptionReasonCode>VATEX-EU-IC</ram:ExemptionReasonCode>
+        <ram:RateApplicablePercent>0</ram:RateApplicablePercent>
+      </ram:ApplicableTradeTax>
+      <ram:ApplicableTradeTax>
+        <ram:CalculatedAmount>0.00</ram:CalculatedAmount>
+        <ram:TypeCode>VAT</ram:TypeCode>
+        <ram:ExemptionReason>Reverse charge (§ 13b UStG)</ram:ExemptionReason>
+        <ram:BasisAmount>3000.00</ram:BasisAmount>
+        <ram:CategoryCode>AE</ram:CategoryCode>
+        <ram:ExemptionReasonCode>VATEX-EU-AE</ram:ExemptionReasonCode>
+        <ram:RateApplicablePercent>0</ram:RateApplicablePercent>
+      </ram:ApplicableTradeTax>
+      <ram:ApplicableTradeTax>
+        <ram:CalculatedAmount>0.00</ram:CalculatedAmount>
+        <ram:TypeCode>VAT</ram:TypeCode>
+        <ram:BasisAmount>4585.60</ram:BasisAmount>
+        <ram:CategoryCode>Z</ram:CategoryCode>
+        <ram:RateApplicablePercent>0</ram:RateApplicablePercent>
+      </ram:ApplicableTradeTax>
+      <ram:BillingSpecifiedPeriod>
+        <ram:StartDateTime>
+          <udt:DateTimeString format="102">20261101</udt:DateTimeString>
+        </ram:StartDateTime>
+        <ram:EndDateTime>
+          <udt:DateTimeString format="102">20261130</udt:DateTimeString>
+        </ram:EndDateTime>
+      </ram:BillingSpecifiedPeriod>
+      <ram:SpecifiedTradeAllowanceCharge>
+        <ram:ChargeIndicator>
+          <udt:Indicator>false</udt:Indicator>
+        </ram:ChargeIndicator>
+        <ram:CalculationPercent>10</ram:CalculationPercent>
+        <ram:BasisAmount>5000.00</ram:BasisAmount>
+        <ram:ActualAmount>500.00</ram:ActualAmount>
+        <ram:ReasonCode>95</ram:ReasonCode>
+        <ram:Reason>Volume Discount</ram:Reason>
+        <ram:CategoryTradeTax>
+          <ram:TypeCode>VAT</ram:TypeCode>
+          <ram:CategoryCode>S</ram:CategoryCode>
+          <ram:RateApplicablePercent>19</ram:RateApplicablePercent>
+        </ram:CategoryTradeTax>
+      </ram:SpecifiedTradeAllowanceCharge>
+      <ram:SpecifiedTradeAllowanceCharge>
+        <ram:ChargeIndicator>
+          <udt:Indicator>true</udt:Indicator>
+        </ram:ChargeIndicator>
+        <ram:ActualAmount>100.00</ram:ActualAmount>
+        <ram:ReasonCode>FC</ram:ReasonCode>
+        <ram:Reason>Freight Charge</ram:Reason>
+        <ram:CategoryTradeTax>
+          <ram:TypeCode>VAT</ram:TypeCode>
+          <ram:CategoryCode>S</ram:CategoryCode>
+          <ram:RateApplicablePercent>19</ram:RateApplicablePercent>
+        </ram:CategoryTradeTax>
+      </ram:SpecifiedTradeAllowanceCharge>
+      <ram:SpecifiedTradePaymentTerms>
+        <ram:Description>#SKONTO#TAGE=14#PROZENT=2.00#</ram:Description>
+        <ram:DueDateDateTime>
+          <udt:DateTimeString format="102">20261220</udt:DateTimeString>
+        </ram:DueDateDateTime>
+      </ram:SpecifiedTradePaymentTerms>
+      <ram:SpecifiedTradeSettlementHeaderMonetarySummation>
+        <ram:LineTotalAmount>20885.60</ram:LineTotalAmount>
+        <ram:ChargeTotalAmount>100.00</ram:ChargeTotalAmount>
+        <ram:AllowanceTotalAmount>500.00</ram:AllowanceTotalAmount>
+        <ram:TaxBasisTotalAmount>20485.60</ram:TaxBasisTotalAmount>
+        <ram:TaxTotalAmount currencyID="EUR">874.00</ram:TaxTotalAmount>
+        <ram:RoundingAmount>0.00</ram:RoundingAmount>
+        <ram:GrandTotalAmount>21359.60</ram:GrandTotalAmount>
+        <ram:TotalPrepaidAmount>5000.00</ram:TotalPrepaidAmount>
+        <ram:DuePayableAmount>16359.60</ram:DuePayableAmount>
+      </ram:SpecifiedTradeSettlementHeaderMonetarySummation>
+      <ram:InvoiceReferencedDocument>
+        <ram:IssuerAssignedID>INV-2025-1001</ram:IssuerAssignedID>
+        <ram:FormattedIssueDateTime>
+          <qdt:DateTimeString format="102">20251215</qdt:DateTimeString>
+        </ram:FormattedIssueDateTime>
+      </ram:InvoiceReferencedDocument>
+      <ram:ReceivableSpecifiedTradeAccountingAccount>
+        <ram:ID>4025:123:4343</ram:ID>
+      </ram:ReceivableSpecifiedTradeAccountingAccount>
+    </ram:ApplicableHeaderTradeSettlement>
+  </rsm:SupplyChainTradeTransaction>
+</rsm:CrossIndustryInvoice>

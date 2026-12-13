@@ -1,0 +1,278 @@
+WEBVTT
+
+00:00:00.310 --> 00:00:03.235
+A tax authority might flag this invoice
+
+00:00:03.270 --> 00:00:04.555
+after you submit it.
+
+00:00:04.590 --> 00:00:06.990
+But you can catch the error days earlier.
+
+00:00:07.970 --> 00:00:10.935
+Open the Peppol Validator in Sorgera.
+
+00:00:10.970 --> 00:00:15.615
+Choose your rules and drop in three files.
+
+00:00:15.650 --> 00:00:16.855
+Two are valid.
+
+00:00:16.890 --> 00:00:18.665
+Open the one that failed.
+
+00:00:19.440 --> 00:00:21.720
+Select the first Schematron error.
+
+00:00:22.840 --> 00:00:24.285
+Look at the cents.
+
+00:00:24.320 --> 00:00:26.805
+The line total ends in sixty-five,
+
+00:00:26.840 --> 00:00:28.280
+but it should be fifty-six.
+
+00:00:30.120 --> 00:00:32.160
+Correct the line total in
+your accounting system.
+
+00:00:32.560 --> 00:00:36.045
+Export the XML again,
+and run the same checks.
+
+00:00:36.080 --> 00:00:37.765
+Both errors are gone.
+
+00:00:38.370 --> 00:00:41.015
+Now let's give that invoice
+your company's look.
+
+00:00:41.050 --> 00:00:43.695
+In Sorgera Studio, place the logo,
+
+00:00:43.730 --> 00:00:45.615
+choose a header color, and
+
+00:00:45.650 --> 00:00:48.010
+drag the unit price next to the description.
+
+00:00:49.440 --> 00:00:50.805
+Save your design.
+
+00:00:50.840 --> 00:00:54.445
+In PDF Converter, choose
+it under Your Templates.
+
+00:00:54.480 --> 00:00:56.845
+Upload the corrected XML,
+
+00:00:56.880 --> 00:00:59.485
+then click Convert and download.
+
+00:00:59.520 --> 00:01:00.680
+There's the same invoice number.
+
+00:01:02.210 --> 00:01:03.535
+Your team can also work with
+
+00:01:03.570 --> 00:01:05.895
+PINT for the United Arab Emirates,
+
+00:01:05.930 --> 00:01:09.135
+Factur-X for France, ZUGFeRD for Germany,
+
+00:01:09.170 --> 00:01:11.315
+and KSeF for Poland.
+
+00:01:11.990 --> 00:01:14.035
+Here's the same invoice from the Emirates,
+
+00:01:14.070 --> 00:01:16.070
+with Arabic and English side by side.
+
+00:01:17.620 --> 00:01:20.065
+Choose the validator that matches the file.
+
+00:01:20.100 --> 00:01:24.145
+For the Emirates, use PINT AE.
+
+00:01:24.180 --> 00:01:25.505
+Here, the invoice declares the
+
+00:01:25.540 --> 00:01:27.980
+European billing rules by mistake.
+
+00:01:28.560 --> 00:01:30.640
+Check the profile in your export settings.
+
+00:01:31.140 --> 00:01:32.405
+Then validate again with
+
+00:01:32.440 --> 00:01:34.325
+the right regional rules.
+
+00:01:34.360 --> 00:01:35.565
+Australia and New Zealand
+
+00:01:35.600 --> 00:01:37.085
+share one validator.
+
+00:01:37.120 --> 00:01:39.445
+Singapore, Japan, Malaysia, Oman
+
+00:01:39.480 --> 00:01:42.115
+and Europe each have their own.
+
+00:01:42.830 --> 00:01:45.350
+For Germany, drop in a ZUGFeRD PDF.
+
+00:01:45.950 --> 00:01:48.555
+The validator reads the XML inside it.
+
+00:01:48.590 --> 00:01:49.475
+You can also check an
+
+00:01:49.510 --> 00:01:51.965
+XRechnung invoice directly.
+
+00:01:52.700 --> 00:01:54.345
+For French invoices, open the
+
+00:01:54.380 --> 00:01:56.980
+Factur-X and CTC validator.
+
+00:01:57.580 --> 00:02:01.065
+It accepts invoice XML or a hybrid PDF.
+
+00:02:01.100 --> 00:02:03.965
+Check which profile the file uses.
+
+00:02:04.710 --> 00:02:05.995
+For reporting, use the
+
+00:02:06.030 --> 00:02:07.755
+separate French validator.
+
+00:02:07.790 --> 00:02:09.635
+It recognizes Flux 10 reports
+
+00:02:09.670 --> 00:02:11.235
+for transactions and payments,
+
+00:02:11.270 --> 00:02:12.955
+and CDAR messages that describe
+
+00:02:12.990 --> 00:02:14.230
+the status of an invoice.
+
+00:02:15.820 --> 00:02:17.605
+In Poland, check the invoice against
+
+00:02:17.640 --> 00:02:20.285
+the KSeF FA(3) schema.
+
+00:02:20.320 --> 00:02:22.325
+Here, the invoice number is missing.
+
+00:02:22.360 --> 00:02:24.360
+Restore it in the source and check again.
+
+00:02:26.680 --> 00:02:28.685
+With Factur-X and ZUGFeRD,
+
+00:02:28.720 --> 00:02:32.640
+the PDF can carry the invoice XML inside it.
+
+00:02:33.490 --> 00:02:36.175
+What if your system needs UBL?
+
+00:02:36.210 --> 00:02:37.735
+Open the converter, drop in
+
+00:02:37.770 --> 00:02:38.935
+the French document
+
+00:02:38.970 --> 00:02:41.015
+and review the UBL output.
+
+00:02:41.050 --> 00:02:42.695
+You can also turn a UBL invoice
+
+00:02:42.730 --> 00:02:44.410
+into ZUGFeRD.
+
+00:02:46.170 --> 00:02:47.695
+Starting from scratch?
+
+00:02:47.730 --> 00:02:48.775
+Look up a recipient in
+
+00:02:48.810 --> 00:02:49.855
+the Peppol directory
+
+00:02:49.890 --> 00:02:52.055
+and check which documents they accept.
+
+00:02:52.090 --> 00:02:53.935
+Then build an invoice in Peppol
+
+00:02:53.970 --> 00:02:56.370
+or use the Polish invoice builder.
+
+00:02:57.060 --> 00:02:58.825
+Compare fields across formats
+
+00:02:58.860 --> 00:03:00.180
+before choosing your layout.
+
+00:03:00.740 --> 00:03:02.545
+Save the template once, and use it
+
+00:03:02.580 --> 00:03:05.700
+for a single invoice or a whole ZIP file.
+
+00:03:06.810 --> 00:03:08.495
+Use Sorgera on the web.
+
+00:03:08.530 --> 00:03:10.975
+Connect your ERP through the API.
+
+00:03:11.010 --> 00:03:13.215
+Or process invoices inside your network
+
+00:03:13.250 --> 00:03:14.530
+with Sorgera On-Premise.
+
+00:03:15.710 --> 00:03:17.275
+For a repeatable workflow,
+
+00:03:17.310 --> 00:03:19.795
+call the REST API from your application.
+
+00:03:19.830 --> 00:03:21.595
+Run checks from the command line,
+
+00:03:21.630 --> 00:03:23.475
+automate them in n8n,
+
+00:03:23.510 --> 00:03:25.410
+or connect an assistant through MCP.
+
+00:03:26.970 --> 00:03:28.695
+If you build invoicing software,
+
+00:03:28.730 --> 00:03:29.535
+you can offer these tools
+
+00:03:29.570 --> 00:03:31.215
+under your own brand.
+
+00:03:31.250 --> 00:03:33.130
+Keep each customer's templates separate.
+
+00:03:35.520 --> 00:03:36.725
+Try the validator with a
+
+00:03:36.760 --> 00:03:39.480
+sample invoice at Sorgera Services.
